@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: Please cite the original article, and this repository if you use its code.
+title: "E-LASSO without the LASSO: a replication of Han, He, Rapach and Zhou (2024)"
+type: software
+authors:
+  - given-names: Kai
+    family-names: Horkan
+version: 1.0.0
+date-released: 2026-12-22
+license: GPL-2.0-only
+references:
+  - type: article
+    title: "Cross-sectional expected returns: new Fama–MacBeth regressions in the era of machine learning"
+    authors:
+      - {given-names: Yufeng, family-names: Han}
+      - {given-names: Ai, family-names: He}
+      - {given-names: David E., family-names: Rapach}
+      - {given-names: Guofu, family-names: Zhou}
+    journal: Review of Finance
+    volume: 28
+    issue: 6
+    start: 1807
+    end: 1831
+    year: 2024
+    doi: 10.1093/rof/rfae027

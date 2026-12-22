@@ -1,0 +1,315 @@
+table,row,stat,printed
+AIII Panel A (S-LASSO),1,vol,4.67
+AIII Panel A (S-LASSO),1,r2csos,-34.15
+AIII Panel A (S-LASSO),1,delta,0.07
+AIII Panel A (S-LASSO),1,t_delta0,6.51
+AIII Panel A (S-LASSO),1,t_delta1,-82.35
+AIII Panel A (S-LASSO),1,r2csmz,2.77
+AIII Panel A (S-LASSO),36,vol,1.16
+AIII Panel A (S-LASSO),36,r2csos,-0.79
+AIII Panel A (S-LASSO),36,delta,0.38
+AIII Panel A (S-LASSO),36,t_delta0,7.92
+AIII Panel A (S-LASSO),36,t_delta1,-12.79
+AIII Panel A (S-LASSO),36,r2csmz,2.36
+AIII Panel A (S-LASSO),60,vol,1.02
+AIII Panel A (S-LASSO),60,r2csos,-0.38
+AIII Panel A (S-LASSO),60,delta,0.46
+AIII Panel A (S-LASSO),60,t_delta0,9.04
+AIII Panel A (S-LASSO),60,t_delta1,-10.76
+AIII Panel A (S-LASSO),60,r2csmz,2.00
+AIII Panel A (S-LASSO),120,vol,0.89
+AIII Panel A (S-LASSO),120,r2csos,-0.09
+AIII Panel A (S-LASSO),120,delta,0.55
+AIII Panel A (S-LASSO),120,t_delta0,10.51
+AIII Panel A (S-LASSO),120,t_delta1,-8.73
+AIII Panel A (S-LASSO),120,r2csmz,1.74
+AIII Panel A (S-LASSO),all,vol,0.84
+AIII Panel A (S-LASSO),all,r2csos,0.08
+AIII Panel A (S-LASSO),all,delta,0.60
+AIII Panel A (S-LASSO),all,t_delta0,11.69
+AIII Panel A (S-LASSO),all,t_delta1,-7.82
+AIII Panel A (S-LASSO),all,r2csmz,1.64
+AIII Panel B (C-LASSO),all,vol,0.19
+AIII Panel B (C-LASSO),all,r2csos,0.07
+AIII Panel B (C-LASSO),all,delta,1.98
+AIII Panel B (C-LASSO),all,t_delta0,4.24
+AIII Panel B (C-LASSO),all,t_delta1,2.10
+AIII Panel B (C-LASSO),all,r2csmz,4.40
+Table 1 Panel B (E-LASSO),1,vol,0.51
+Table 1 Panel B (E-LASSO),1,r2csos,0.21
+Table 1 Panel B (E-LASSO),1,delta,1.16
+Table 1 Panel B (E-LASSO),1,t_delta0,3.91
+Table 1 Panel B (E-LASSO),1,t_delta1,0.54
+Table 1 Panel B (E-LASSO),1,r2csmz,2.77
+Table 1 Panel B (E-LASSO),36,vol,0.45
+Table 1 Panel B (E-LASSO),36,r2csos,0.45
+Table 1 Panel B (E-LASSO),36,delta,1.27
+Table 1 Panel B (E-LASSO),36,t_delta0,12.48
+Table 1 Panel B (E-LASSO),36,t_delta1,2.67
+Table 1 Panel B (E-LASSO),36,r2csmz,1.78
+Table 1 Panel B (E-LASSO),60,vol,0.45
+Table 1 Panel B (E-LASSO),60,r2csos,0.46
+Table 1 Panel B (E-LASSO),60,delta,1.28
+Table 1 Panel B (E-LASSO),60,t_delta0,12.50
+Table 1 Panel B (E-LASSO),60,t_delta1,2.74
+Table 1 Panel B (E-LASSO),60,r2csmz,1.78
+Table 1 Panel B (E-LASSO),120,vol,0.45
+Table 1 Panel B (E-LASSO),120,r2csos,0.46
+Table 1 Panel B (E-LASSO),120,delta,1.28
+Table 1 Panel B (E-LASSO),120,t_delta0,12.63
+Table 1 Panel B (E-LASSO),120,t_delta1,2.80
+Table 1 Panel B (E-LASSO),120,r2csmz,1.78
+Table 1 Panel B (E-LASSO),all,vol,0.43
+Table 1 Panel B (E-LASSO),all,r2csos,0.45
+Table 1 Panel B (E-LASSO),all,delta,1.31
+Table 1 Panel B (E-LASSO),all,t_delta0,12.99
+Table 1 Panel B (E-LASSO),all,t_delta1,3.06
+Table 1 Panel B (E-LASSO),all,r2csmz,1.80
+Encompassing test,S vs. C,theta,0.49
+Encompassing test,S vs. C,t_theta0,27.70
+Encompassing test,S vs. C,t_theta1,-29.06
+Table 3 (E-LASSO row),Expanding,mean,21.16
+Table 3 (E-LASSO row),Expanding,vol,12.84
+Table 3 (E-LASSO row),Expanding,sharpe,1.65
+Table 3 (E-LASSO row),Expanding,mdd,30.69
+Table 3 (E-LASSO row),Expanding,calmar,0.69
+Table AIV (average payoffs),LogPrice,payoff,-0.049
+Table AIV (average payoffs),LogSize,payoff,-0.102
+Table AIV (average payoffs),ShortTermReversal,payoff,-0.306
+Table AIV (average payoffs),AbnormalAccruals,payoff,0.020
+Table AIV (average payoffs),Accruals,payoff,0.001
+Table AIV (average payoffs),AccrualsBM,payoff,0.002
+Table AIV (average payoffs),Activism1,payoff,-0.004
+Table AIV (average payoffs),Activism2,payoff,0.009
+Table AIV (average payoffs),AdExp,payoff,0.000
+Table AIV (average payoffs),AgeIPO,payoff,0.015
+Table AIV (average payoffs),AM,payoff,0.029
+Table AIV (average payoffs),AnalystRevision,payoff,0.034
+Table AIV (average payoffs),AnalystValue,payoff,0.010
+Table AIV (average payoffs),AnnouncementReturn,payoff,0.119
+Table AIV (average payoffs),AOP,payoff,0.012
+Table AIV (average payoffs),AssetGrowth,payoff,0.002
+Table AIV (average payoffs),Beta,payoff,0.006
+Table AIV (average payoffs),BetaFP,payoff,0.011
+Table AIV (average payoffs),BetaLiquidityPS,payoff,-0.001
+Table AIV (average payoffs),BetaTailRisk,payoff,0.019
+Table AIV (average payoffs),betaVIX,payoff,0.053
+Table AIV (average payoffs),BidAskSpread,payoff,0.013
+Table AIV (average payoffs),BM,payoff,0.050
+Table AIV (average payoffs),BMdec,payoff,-0.028
+Table AIV (average payoffs),BookLeverage,payoff,0.025
+Table AIV (average payoffs),BPEBM,payoff,-0.023
+Table AIV (average payoffs),BrandInvest,payoff,0.001
+Table AIV (average payoffs),Cash,payoff,0.066
+Table AIV (average payoffs),CashProd,payoff,0.000
+Table AIV (average payoffs),CBOperProf,payoff,0.059
+Table AIV (average payoffs),CF,payoff,0.073
+Table AIV (average payoffs),cfp,payoff,0.010
+Table AIV (average payoffs),ChangeInRecommendation,payoff,0.011
+Table AIV (average payoffs),ChAssetTurnover,payoff,0.010
+Table AIV (average payoffs),ChEQ,payoff,0.005
+Table AIV (average payoffs),ChForecastAccrual,payoff,0.026
+Table AIV (average payoffs),ChInv,payoff,0.001
+Table AIV (average payoffs),ChInvIA,payoff,0.002
+Table AIV (average payoffs),ChNAnalyst,payoff,0.003
+Table AIV (average payoffs),ChNNCOA,payoff,-0.001
+Table AIV (average payoffs),ChNWC,payoff,-0.007
+Table AIV (average payoffs),ChTax,payoff,0.040
+Table AIV (average payoffs),CitationsRD,payoff,0.004
+Table AIV (average payoffs),CompEquIss,payoff,0.007
+Table AIV (average payoffs),CompositeDebtIssuance,payoff,0.000
+Table AIV (average payoffs),ConsRecomm,payoff,0.007
+Table AIV (average payoffs),ConvDebt,payoff,0.012
+Table AIV (average payoffs),CoskewACX,payoff,0.000
+Table AIV (average payoffs),Coskewness,payoff,0.026
+Table AIV (average payoffs),CredRatDG,payoff,-0.002
+Table AIV (average payoffs),CustomerMomentum,payoff,0.039
+Table AIV (average payoffs),DebtIssuance,payoff,0.002
+Table AIV (average payoffs),DelBreadth,payoff,0.012
+Table AIV (average payoffs),DelCOA,payoff,0.019
+Table AIV (average payoffs),DelCOL,payoff,-0.016
+Table AIV (average payoffs),DelDRC,payoff,-0.010
+Table AIV (average payoffs),DelEqu,payoff,0.013
+Table AIV (average payoffs),DelFINL,payoff,0.016
+Table AIV (average payoffs),DelLTI,payoff,-0.007
+Table AIV (average payoffs),DelNetFin,payoff,-0.010
+Table AIV (average payoffs),DivInit,payoff,0.008
+Table AIV (average payoffs),DivOmit,payoff,-0.002
+Table AIV (average payoffs),DivSeason,payoff,0.030
+Table AIV (average payoffs),DivYieldST,payoff,0.024
+Table AIV (average payoffs),dNoa,payoff,0.008
+Table AIV (average payoffs),DolVol,payoff,0.008
+Table AIV (average payoffs),DownRecomm,payoff,0.005
+Table AIV (average payoffs),EarningsConsistency,payoff,-0.005
+Table AIV (average payoffs),EarningsForecastDisparity,payoff,0.020
+Table AIV (average payoffs),EarningsStreak,payoff,0.030
+Table AIV (average payoffs),EarningsSurprise,payoff,0.018
+Table AIV (average payoffs),EarnSupBig,payoff,0.010
+Table AIV (average payoffs),EBM,payoff,0.032
+Table AIV (average payoffs),EntMult,payoff,-0.016
+Table AIV (average payoffs),EP,payoff,-0.016
+Table AIV (average payoffs),EquityDuration,payoff,-0.015
+Table AIV (average payoffs),ExchSwitch,payoff,0.014
+Table AIV (average payoffs),ExclExp,payoff,0.003
+Table AIV (average payoffs),FEPS,payoff,-0.005
+Table AIV (average payoffs),fgr5yrLag,payoff,-0.026
+Table AIV (average payoffs),FirmAge,payoff,-0.002
+Table AIV (average payoffs),FirmAgeMom,payoff,0.010
+Table AIV (average payoffs),ForecastDispersion,payoff,-0.009
+Table AIV (average payoffs),FR,payoff,0.029
+Table AIV (average payoffs),Frontier,payoff,-0.001
+Table AIV (average payoffs),Governance,payoff,-0.004
+Table AIV (average payoffs),GP,payoff,0.016
+Table AIV (average payoffs),GrAdExp,payoff,0.006
+Table AIV (average payoffs),grcapx,payoff,0.006
+Table AIV (average payoffs),grcapx3y,payoff,0.006
+Table AIV (average payoffs),GrLTNOA,payoff,-0.014
+Table AIV (average payoffs),GrSaleToGrInv,payoff,0.007
+Table AIV (average payoffs),GrSaleToGrOverhead,payoff,-0.003
+Table AIV (average payoffs),Herf,payoff,-0.002
+Table AIV (average payoffs),HerfAsset,payoff,0.002
+Table AIV (average payoffs),HerfBE,payoff,-0.007
+Table AIV (average payoffs),High52,payoff,-0.022
+Table AIV (average payoffs),hire,payoff,-0.005
+Table AIV (average payoffs),IdioRisk,payoff,0.088
+Table AIV (average payoffs),IdioVol3F,payoff,0.106
+Table AIV (average payoffs),IdioVolAHT,payoff,0.083
+Table AIV (average payoffs),Illiquidity,payoff,0.058
+Table AIV (average payoffs),IndIPO,payoff,0.003
+Table AIV (average payoffs),IndMom,payoff,0.033
+Table AIV (average payoffs),IndRetBig,payoff,0.146
+Table AIV (average payoffs),IntanBM,payoff,0.024
+Table AIV (average payoffs),IntanCFP,payoff,0.016
+Table AIV (average payoffs),IntanEP,payoff,0.011
+Table AIV (average payoffs),IntanSP,payoff,-0.013
+Table AIV (average payoffs),IntMom,payoff,0.038
+Table AIV (average payoffs),Investment,payoff,0.012
+Table AIV (average payoffs),InvestPPEInv,payoff,-0.015
+Table AIV (average payoffs),InvGrowth,payoff,0.014
+Table AIV (average payoffs),IO_ShortInterest,payoff,0.006
+Table AIV (average payoffs),iomom_cust,payoff,0.021
+Table AIV (average payoffs),iomom_supp,payoff,0.012
+Table AIV (average payoffs),Leverage,payoff,-0.006
+Table AIV (average payoffs),LRreversal,payoff,-0.026
+Table AIV (average payoffs),MaxRet,payoff,-0.016
+Table AIV (average payoffs),MeanRankRevGrowth,payoff,-0.003
+Table AIV (average payoffs),Mom12m,payoff,0.105
+Table AIV (average payoffs),Mom12mOffSeason,payoff,0.016
+Table AIV (average payoffs),Mom6m,payoff,0.041
+Table AIV (average payoffs),Mom6mJunk,payoff,0.013
+Table AIV (average payoffs),MomOffSeason,payoff,0.056
+Table AIV (average payoffs),MomOffSeason06YrPlus,payoff,0.029
+Table AIV (average payoffs),MomOffSeason11YrPlus,payoff,0.010
+Table AIV (average payoffs),MomOffSeason16YrPlus,payoff,0.011
+Table AIV (average payoffs),MomRev,payoff,-0.001
+Table AIV (average payoffs),MomSeason,payoff,0.094
+Table AIV (average payoffs),MomSeason06YrPlus,payoff,0.047
+Table AIV (average payoffs),MomSeason11YrPlus,payoff,0.011
+Table AIV (average payoffs),MomSeason16YrPlus,payoff,0.004
+Table AIV (average payoffs),MomSeasonShort,payoff,0.038
+Table AIV (average payoffs),MomVol,payoff,-0.034
+Table AIV (average payoffs),MRreversal,payoff,0.027
+Table AIV (average payoffs),MS,payoff,0.004
+Table AIV (average payoffs),NetDebtFinance,payoff,-0.016
+Table AIV (average payoffs),NetDebtPrice,payoff,0.026
+Table AIV (average payoffs),NetEquityFinance,payoff,-0.006
+Table AIV (average payoffs),NetPayoutYield,payoff,-0.002
+Table AIV (average payoffs),NOA,payoff,0.006
+Table AIV (average payoffs),NumEarnIncrease,payoff,0.005
+Table AIV (average payoffs),OperProf,payoff,0.007
+Table AIV (average payoffs),OperProfRD,payoff,-0.007
+Table AIV (average payoffs),OPLeverage,payoff,-0.002
+Table AIV (average payoffs),OptionVolume1,payoff,0.001
+Table AIV (average payoffs),OptionVolume2,payoff,0.019
+Table AIV (average payoffs),OrderBacklog,payoff,-0.014
+Table AIV (average payoffs),OrderBacklogChg,payoff,-0.002
+Table AIV (average payoffs),OrgCap,payoff,0.015
+Table AIV (average payoffs),OScore,payoff,-0.013
+Table AIV (average payoffs),PatentsRD,payoff,0.007
+Table AIV (average payoffs),PayoutYield,payoff,-0.004
+Table AIV (average payoffs),PctAcc,payoff,-0.008
+Table AIV (average payoffs),PctTotAcc,payoff,0.029
+Table AIV (average payoffs),PredictedFE,payoff,0.005
+Table AIV (average payoffs),PriceDelayRsq,payoff,0.007
+Table AIV (average payoffs),PriceDelaySlope,payoff,0.008
+Table AIV (average payoffs),PriceDelayTstat,payoff,-0.001
+Table AIV (average payoffs),ProbInformedTrading,payoff,0.004
+Table AIV (average payoffs),PS,payoff,0.009
+Table AIV (average payoffs),RD,payoff,0.011
+Table AIV (average payoffs),RDAbility,payoff,0.000
+Table AIV (average payoffs),RDcap,payoff,0.035
+Table AIV (average payoffs),RDIPO,payoff,0.021
+Table AIV (average payoffs),RDS,payoff,0.002
+Table AIV (average payoffs),realestate,payoff,0.014
+Table AIV (average payoffs),Recomm_ShortInterest,payoff,-0.002
+Table AIV (average payoffs),ResidualMomentum,payoff,-0.042
+Table AIV (average payoffs),retConglomerate,payoff,0.013
+Table AIV (average payoffs),ReturnSkew,payoff,-0.042
+Table AIV (average payoffs),ReturnSkew3F,payoff,-0.035
+Table AIV (average payoffs),REV6,payoff,-0.005
+Table AIV (average payoffs),RevenueSurprise,payoff,-0.009
+Table AIV (average payoffs),RIO_Disp,payoff,-0.002
+Table AIV (average payoffs),RIO_MB,payoff,0.003
+Table AIV (average payoffs),RIO_Turnover,payoff,-0.009
+Table AIV (average payoffs),RIO_Volatility,payoff,0.008
+Table AIV (average payoffs),roaq,payoff,0.030
+Table AIV (average payoffs),RoE,payoff,0.008
+Table AIV (average payoffs),sfe,payoff,0.007
+Table AIV (average payoffs),ShareIss1Y,payoff,0.003
+Table AIV (average payoffs),ShareIss5Y,payoff,-0.004
+Table AIV (average payoffs),ShareRepurchase,payoff,0.006
+Table AIV (average payoffs),ShareVol,payoff,0.007
+Table AIV (average payoffs),ShortInterest,payoff,0.022
+Table AIV (average payoffs),sinAlgo,payoff,0.010
+Table AIV (average payoffs),skew1,payoff,0.017
+Table AIV (average payoffs),SmileSlope,payoff,0.136
+Table AIV (average payoffs),SP,payoff,-0.002
+Table AIV (average payoffs),Spinoff,payoff,0.023
+Table AIV (average payoffs),std_turn,payoff,0.013
+Table AIV (average payoffs),SurpriseRD,payoff,-0.004
+Table AIV (average payoffs),tang,payoff,-0.029
+Table AIV (average payoffs),Tax,payoff,0.003
+Table AIV (average payoffs),TotalAccruals,payoff,0.002
+Table AIV (average payoffs),TrendFactor,payoff,0.229
+Table AIV (average payoffs),UpRecomm,payoff,0.028
+Table AIV (average payoffs),VarCF,payoff,-0.017
+Table AIV (average payoffs),VolMkt,payoff,0.029
+Table AIV (average payoffs),VolSD,payoff,0.003
+Table AIV (average payoffs),VolumeTrend,payoff,0.006
+Table AIV (average payoffs),XFIN,payoff,0.018
+Table AIV (average payoffs),zerotrade,payoff,-0.030
+Table AIV (average payoffs),zerotradeAlt1,payoff,-0.020
+Table AIV (average payoffs),zerotradeAlt12,payoff,0.006
+Fn. 26 counts,Signals,|t| > 3,120
+Fn. 26 counts,Signals,Bonferroni,102
+Fn. 26 counts,Signals,|t| > 1.96,149
+Table 1 Panel A (S-WLS),1,vol,4.84
+Table 1 Panel A (S-WLS),1,r2csos,-37.01
+Table 1 Panel A (S-WLS),1,delta,0.07
+Table 1 Panel A (S-WLS),1,t_delta0,6.53
+Table 1 Panel A (S-WLS),1,t_delta1,-89.48
+Table 1 Panel A (S-WLS),1,r2csmz,2.63
+Table 1 Panel A (S-WLS),36,vol,1.22
+Table 1 Panel A (S-WLS),36,r2csos,-0.98
+Table 1 Panel A (S-WLS),36,delta,0.36
+Table 1 Panel A (S-WLS),36,t_delta0,7.90
+Table 1 Panel A (S-WLS),36,t_delta1,-14.24
+Table 1 Panel A (S-WLS),36,r2csmz,2.28
+Table 1 Panel A (S-WLS),60,vol,1.07
+Table 1 Panel A (S-WLS),60,r2csos,-0.53
+Table 1 Panel A (S-WLS),60,delta,0.42
+Table 1 Panel A (S-WLS),60,t_delta0,8.92
+Table 1 Panel A (S-WLS),60,t_delta1,-12.24
+Table 1 Panel A (S-WLS),60,r2csmz,1.94
+Table 1 Panel A (S-WLS),120,vol,0.94
+Table 1 Panel A (S-WLS),120,r2csos,-0.19
+Table 1 Panel A (S-WLS),120,delta,0.51
+Table 1 Panel A (S-WLS),120,t_delta0,10.41
+Table 1 Panel A (S-WLS),120,t_delta1,-10.12
+Table 1 Panel A (S-WLS),120,r2csmz,1.71
+Table 1 Panel A (S-WLS),all,vol,0.89
+Table 1 Panel A (S-WLS),all,r2csos,-0.03
+Table 1 Panel A (S-WLS),all,delta,0.56
+Table 1 Panel A (S-WLS),all,t_delta0,11.48
+Table 1 Panel A (S-WLS),all,t_delta1,-9.02
+Table 1 Panel A (S-WLS),all,r2csmz,1.65

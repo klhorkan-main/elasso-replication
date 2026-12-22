@@ -1,0 +1,114 @@
+{
+ "printed_numbers": 314,
+ "matching_as_coded": 314,
+ "matching_eq14": 231,
+ "by_table": {
+  "AIII Panel A (S-LASSO)": {
+   "as_coded": 30,
+   "eq14": 30,
+   "printed": 30
+  },
+  "AIII Panel B (C-LASSO)": {
+   "as_coded": 6,
+   "eq14": 1,
+   "printed": 6
+  },
+  "Encompassing test": {
+   "as_coded": 3,
+   "eq14": 1,
+   "printed": 3
+  },
+  "Fn. 26 counts": {
+   "as_coded": 3,
+   "eq14": 1,
+   "printed": 3
+  },
+  "Table 1 Panel A (S-WLS)": {
+   "as_coded": 30,
+   "eq14": 30,
+   "printed": 30
+  },
+  "Table 1 Panel B (E-LASSO)": {
+   "as_coded": 30,
+   "eq14": 8,
+   "printed": 30
+  },
+  "Table 3 (E-LASSO row)": {
+   "as_coded": 5,
+   "eq14": 0,
+   "printed": 5
+  },
+  "Table AIV (average payoffs)": {
+   "as_coded": 207,
+   "eq14": 160,
+   "printed": 207
+  }
+ },
+ "performance_as_coded": {
+  "mean": 21.15564833199941,
+  "vol": 12.836260346399728,
+  "sharpe": 1.6481161772270438,
+  "mdd": 30.6852863075859,
+  "calmar": 0.6894394961786421
+ },
+ "performance_eq14": {
+  "mean": 21.20485660925909,
+  "vol": 12.995941099631631,
+  "sharpe": 1.631652255630809,
+  "mdd": 22.73572607171478,
+  "calmar": 0.9326667880486023
+ },
+ "as_coded_minus_eq14": {
+  "months": 624,
+  "sharpe": [
+   1.6481161772270436,
+   1.6316522556308088
+  ],
+  "d_sharpe": {
+   "est": 0.016477129718371928,
+   "se": 0.054195730460987315,
+   "t": 0.30403003296049225,
+   "ci90": [
+    -0.07266691409566745,
+    0.1056211735324113
+   ],
+   "equivalent": false,
+   "mde": 0.13475632133900067
+  },
+  "d_sharpe_iid": {
+   "est": 0.016463921596234377,
+   "se": 0.052775244728514345,
+   "t": 0.31196296068218815,
+   "ci90": [
+    -0.07034363110871401,
+    0.10327147430118276
+   ],
+   "equivalent": false,
+   "mde": 0.13122431927547307
+  },
+  "d_sharpe_bootstrap_ci90": [
+   -0.08409874737606103,
+   0.1031255085249903
+  ],
+  "return_corr": 0.9405221311407491,
+  "r2csos": [
+   0.4479326981353921,
+   0.45022629752103444
+  ],
+  "d_r2csos": {
+   "est": -0.002293599385642392,
+   "se": 0.01012612094671156,
+   "t": -0.2265032580306316,
+   "ci90": [
+    -0.01894958615179018,
+    0.014362387380505394
+   ],
+   "equivalent": true,
+   "mde": 0.025178345168627693
+  }
+ },
+ "median_selected": {
+  "as_coded": 59.0,
+  "eq14": 59.0
+ }
+}

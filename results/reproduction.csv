@@ -1,0 +1,315 @@
+table,row,stat,printed,as_coded,as_coded_matches,eq14,eq14_matches
+AIII Panel A (S-LASSO),1,vol,4.67,4.6679564,True,4.6679564,True
+AIII Panel A (S-LASSO),1,r2csos,-34.15,-34.152699,True,-34.152699,True
+AIII Panel A (S-LASSO),1,delta,0.07,0.07322677,True,0.07322677,True
+AIII Panel A (S-LASSO),1,t_delta0,6.51,6.5067599,True,6.5067599,True
+AIII Panel A (S-LASSO),1,t_delta1,-82.35,-82.350906,True,-82.350906,True
+AIII Panel A (S-LASSO),1,r2csmz,2.77,2.7747319,True,2.7747319,True
+AIII Panel A (S-LASSO),36,vol,1.16,1.1611335,True,1.1611335,True
+AIII Panel A (S-LASSO),36,r2csos,-0.79,-0.78664404,True,-0.78664404,True
+AIII Panel A (S-LASSO),36,delta,0.38,0.38234842,True,0.38234842,True
+AIII Panel A (S-LASSO),36,t_delta0,7.92,7.9170482,True,7.9170482,True
+AIII Panel A (S-LASSO),36,t_delta1,-12.79,-12.789323,True,-12.789323,True
+AIII Panel A (S-LASSO),36,r2csmz,2.36,2.3582293,True,2.3582293,True
+AIII Panel A (S-LASSO),60,vol,1.02,1.0176254,True,1.0176254,True
+AIII Panel A (S-LASSO),60,r2csos,-0.38,-0.38317742,True,-0.38317742,True
+AIII Panel A (S-LASSO),60,delta,0.46,0.45641764,True,0.45641764,True
+AIII Panel A (S-LASSO),60,t_delta0,9.04,9.0387853,True,9.0387853,True
+AIII Panel A (S-LASSO),60,t_delta1,-10.76,-10.764974,True,-10.764974,True
+AIII Panel A (S-LASSO),60,r2csmz,2.00,2.003292,True,2.003292,True
+AIII Panel A (S-LASSO),120,vol,0.89,0.89345721,True,0.89345721,True
+AIII Panel A (S-LASSO),120,r2csos,-0.09,-0.08541284,True,-0.08541284,True
+AIII Panel A (S-LASSO),120,delta,0.55,0.54622685,True,0.54622685,True
+AIII Panel A (S-LASSO),120,t_delta0,10.51,10.51319,True,10.51319,True
+AIII Panel A (S-LASSO),120,t_delta1,-8.73,-8.7337398,True,-8.7337398,True
+AIII Panel A (S-LASSO),120,r2csmz,1.74,1.7361225,True,1.7361225,True
+AIII Panel A (S-LASSO),all,vol,0.84,0.83854974,True,0.83854974,True
+AIII Panel A (S-LASSO),all,r2csos,0.08,0.079550704,True,0.079550704,True
+AIII Panel A (S-LASSO),all,delta,0.60,0.5990415,True,0.5990415,True
+AIII Panel A (S-LASSO),all,t_delta0,11.69,11.685674,True,11.685674,True
+AIII Panel A (S-LASSO),all,t_delta1,-7.82,-7.821612,True,-7.821612,True
+AIII Panel A (S-LASSO),all,r2csmz,1.64,1.6372063,True,1.6372063,True
+AIII Panel B (C-LASSO),all,vol,0.19,0.18961719,True,0.19161916,True
+AIII Panel B (C-LASSO),all,r2csos,0.07,0.074613741,True,0.089553887,False
+AIII Panel B (C-LASSO),all,delta,1.98,1.984176,True,2.5926367,False
+AIII Panel B (C-LASSO),all,t_delta0,4.24,4.2424603,True,6.1422718,False
+AIII Panel B (C-LASSO),all,t_delta1,2.10,2.1043131,True,3.7731501,False
+AIII Panel B (C-LASSO),all,r2csmz,4.40,4.3999613,True,4.0011679,False
+Table 1 Panel B (E-LASSO),1,vol,0.51,0.50829413,True,0.51617135,False
+Table 1 Panel B (E-LASSO),1,r2csos,0.21,0.20961672,True,0.19471183,False
+Table 1 Panel B (E-LASSO),1,delta,1.16,1.1603164,True,1.1112516,False
+Table 1 Panel B (E-LASSO),1,t_delta0,3.91,3.9117104,True,4.2842176,False
+Table 1 Panel B (E-LASSO),1,t_delta1,0.54,0.54046569,True,0.42890912,False
+Table 1 Panel B (E-LASSO),1,r2csmz,2.77,2.7743235,True,2.8717656,False
+Table 1 Panel B (E-LASSO),36,vol,0.45,0.44812886,True,0.44982073,True
+Table 1 Panel B (E-LASSO),36,r2csos,0.45,0.45430449,True,0.4544667,True
+Table 1 Panel B (E-LASSO),36,delta,1.27,1.271765,True,1.2571943,False
+Table 1 Panel B (E-LASSO),36,t_delta0,12.48,12.48344,True,12.630787,False
+Table 1 Panel B (E-LASSO),36,t_delta1,2.67,2.6676015,True,2.5839815,False
+Table 1 Panel B (E-LASSO),36,r2csmz,1.78,1.7758,True,1.8533495,False
+Table 1 Panel B (E-LASSO),60,vol,0.45,0.44912862,True,0.45096918,True
+Table 1 Panel B (E-LASSO),60,r2csos,0.46,0.45891879,True,0.46098902,True
+Table 1 Panel B (E-LASSO),60,delta,1.28,1.2808487,True,1.2592595,False
+Table 1 Panel B (E-LASSO),60,t_delta0,12.50,12.502383,True,12.90425,False
+Table 1 Panel B (E-LASSO),60,t_delta1,2.74,2.7413685,True,2.6567596,False
+Table 1 Panel B (E-LASSO),60,r2csmz,1.78,1.7839854,True,1.8470723,False
+Table 1 Panel B (E-LASSO),120,vol,0.45,0.44633969,True,0.44840596,True
+Table 1 Panel B (E-LASSO),120,r2csos,0.46,0.45690809,True,0.461045,True
+Table 1 Panel B (E-LASSO),120,delta,1.28,1.2848587,True,1.2613295,False
+Table 1 Panel B (E-LASSO),120,t_delta0,12.63,12.625883,True,12.864377,False
+Table 1 Panel B (E-LASSO),120,t_delta1,2.80,2.7992125,True,2.6653153,False
+Table 1 Panel B (E-LASSO),120,r2csmz,1.78,1.7840331,True,1.8437332,False
+Table 1 Panel B (E-LASSO),all,vol,0.43,0.43136769,True,0.43390883,True
+Table 1 Panel B (E-LASSO),all,r2csos,0.45,0.4479327,True,0.4502263,True
+Table 1 Panel B (E-LASSO),all,delta,1.31,1.308002,True,1.2865082,False
+Table 1 Panel B (E-LASSO),all,t_delta0,12.99,12.988306,True,12.95221,False
+Table 1 Panel B (E-LASSO),all,t_delta1,3.06,3.0584238,True,2.8844859,False
+Table 1 Panel B (E-LASSO),all,r2csmz,1.80,1.7970369,True,1.8703567,False
+Encompassing test,S vs. C,theta,0.49,0.48809038,True,0.49160927,True
+Encompassing test,S vs. C,t_theta0,27.70,27.704384,True,28.427842,False
+Encompassing test,S vs. C,t_theta1,-29.06,-29.056382,True,-29.398249,False
+Table 3 (E-LASSO row),Expanding,mean,21.16,21.155648,True,21.204857,False
+Table 3 (E-LASSO row),Expanding,vol,12.84,12.83626,True,12.995941,False
+Table 3 (E-LASSO row),Expanding,sharpe,1.65,1.6481162,True,1.6316523,False
+Table 3 (E-LASSO row),Expanding,mdd,30.69,30.685286,True,22.735726,False
+Table 3 (E-LASSO row),Expanding,calmar,0.69,0.6894395,True,0.93266679,False
+Table AIV (average payoffs),LogPrice,payoff,-0.049,-0.049127821,True,-0.050052653,False
+Table AIV (average payoffs),LogSize,payoff,-0.102,-0.10185608,True,-0.10081601,False
+Table AIV (average payoffs),ShortTermReversal,payoff,-0.306,-0.30626156,True,-0.30563233,True
+Table AIV (average payoffs),AbnormalAccruals,payoff,0.020,0.019705329,True,0.019746708,True
+Table AIV (average payoffs),Accruals,payoff,0.001,0.001228001,True,0.0015145562,False
+Table AIV (average payoffs),AccrualsBM,payoff,0.002,0.0020245074,True,0.0019253105,True
+Table AIV (average payoffs),Activism1,payoff,-0.004,-0.0044353122,True,-0.0043564334,True
+Table AIV (average payoffs),Activism2,payoff,0.009,0.0089856369,True,0.0090206523,True
+Table AIV (average payoffs),AdExp,payoff,0.000,-0.00010931152,True,0.00020918912,True
+Table AIV (average payoffs),AgeIPO,payoff,0.015,0.014910977,True,0.014900303,True
+Table AIV (average payoffs),AM,payoff,0.029,0.028713637,True,0.028343277,False
+Table AIV (average payoffs),AnalystRevision,payoff,0.034,0.033760618,True,0.033853,True
+Table AIV (average payoffs),AnalystValue,payoff,0.010,0.01006824,True,0.010038583,True
+Table AIV (average payoffs),AnnouncementReturn,payoff,0.119,0.11908291,True,0.11918602,True
+Table AIV (average payoffs),AOP,payoff,0.012,0.012397159,True,0.012444299,True
+Table AIV (average payoffs),AssetGrowth,payoff,0.002,0.0018688763,True,0.0016506462,True
+Table AIV (average payoffs),Beta,payoff,0.006,0.006166517,True,0.0063488368,True
+Table AIV (average payoffs),BetaFP,payoff,0.011,0.011479215,True,0.010398021,False
+Table AIV (average payoffs),BetaLiquidityPS,payoff,-0.001,-0.0013711049,True,-0.0014812799,True
+Table AIV (average payoffs),BetaTailRisk,payoff,0.019,0.019476193,True,0.019342558,True
+Table AIV (average payoffs),betaVIX,payoff,0.053,0.053132638,True,0.053778354,False
+Table AIV (average payoffs),BidAskSpread,payoff,0.013,0.012635028,True,0.011747905,False
+Table AIV (average payoffs),BM,payoff,0.050,0.049833997,True,0.04986862,True
+Table AIV (average payoffs),BMdec,payoff,-0.028,-0.028064889,True,-0.027650766,True
+Table AIV (average payoffs),BookLeverage,payoff,0.025,0.025040861,True,0.024796445,True
+Table AIV (average payoffs),BPEBM,payoff,-0.023,-0.023063069,True,-0.022832727,True
+Table AIV (average payoffs),BrandInvest,payoff,0.001,0.00082483858,True,0.0008549025,True
+Table AIV (average payoffs),Cash,payoff,0.066,0.06610086,True,0.065832115,True
+Table AIV (average payoffs),CashProd,payoff,0.000,-0.00033719995,True,-0.00029969964,True
+Table AIV (average payoffs),CBOperProf,payoff,0.059,0.059020239,True,0.059093835,True
+Table AIV (average payoffs),CF,payoff,0.073,0.073134994,True,0.071814257,False
+Table AIV (average payoffs),cfp,payoff,0.010,0.010029589,True,0.010396658,True
+Table AIV (average payoffs),ChangeInRecommendation,payoff,0.011,0.010810454,True,0.010828489,True
+Table AIV (average payoffs),ChAssetTurnover,payoff,0.010,0.010479374,True,0.010530248,False
+Table AIV (average payoffs),ChEQ,payoff,0.005,0.0046495631,True,0.0046716699,True
+Table AIV (average payoffs),ChForecastAccrual,payoff,0.026,0.025593762,True,0.025530854,True
+Table AIV (average payoffs),ChInv,payoff,0.001,0.00056235708,True,0.00055352561,True
+Table AIV (average payoffs),ChInvIA,payoff,0.002,0.0022138182,True,0.0022370942,True
+Table AIV (average payoffs),ChNAnalyst,payoff,0.003,0.0032796527,True,0.0033122173,True
+Table AIV (average payoffs),ChNNCOA,payoff,-0.001,-0.00052079781,True,-0.00018282245,False
+Table AIV (average payoffs),ChNWC,payoff,-0.007,-0.0072096893,True,-0.0071291887,True
+Table AIV (average payoffs),ChTax,payoff,0.040,0.040150916,True,0.040270629,True
+Table AIV (average payoffs),CitationsRD,payoff,0.004,0.0042379502,True,0.0040308204,True
+Table AIV (average payoffs),CompEquIss,payoff,0.007,0.0066571094,True,0.0067781412,True
+Table AIV (average payoffs),CompositeDebtIssuance,payoff,0.000,0.00030724976,True,0.00028042942,True
+Table AIV (average payoffs),ConsRecomm,payoff,0.007,0.0066497341,True,0.0068627132,True
+Table AIV (average payoffs),ConvDebt,payoff,0.012,0.011663641,True,0.011597464,True
+Table AIV (average payoffs),CoskewACX,payoff,0.000,-0.00033179556,True,-0.0003618658,True
+Table AIV (average payoffs),Coskewness,payoff,0.026,0.025934235,True,0.025770161,True
+Table AIV (average payoffs),CredRatDG,payoff,-0.002,-0.0024147045,True,-0.0022956569,True
+Table AIV (average payoffs),CustomerMomentum,payoff,0.039,0.039247936,True,0.039381087,True
+Table AIV (average payoffs),DebtIssuance,payoff,0.002,0.0015582698,True,0.001354808,False
+Table AIV (average payoffs),DelBreadth,payoff,0.012,0.011977004,True,0.012149068,True
+Table AIV (average payoffs),DelCOA,payoff,0.019,0.019276908,True,0.019113655,True
+Table AIV (average payoffs),DelCOL,payoff,-0.016,-0.015660767,True,-0.015255222,False
+Table AIV (average payoffs),DelDRC,payoff,-0.010,-0.00956484,True,-0.0092555503,False
+Table AIV (average payoffs),DelEqu,payoff,0.013,0.012698424,True,0.012379241,False
+Table AIV (average payoffs),DelFINL,payoff,0.016,0.016324146,True,0.016266148,True
+Table AIV (average payoffs),DelLTI,payoff,-0.007,-0.0070253705,True,-0.0069697719,True
+Table AIV (average payoffs),DelNetFin,payoff,-0.010,-0.010228833,True,-0.009932815,True
+Table AIV (average payoffs),DivInit,payoff,0.008,0.0078307248,True,0.0077394878,True
+Table AIV (average payoffs),DivOmit,payoff,-0.002,-0.0022704938,True,-0.0022381795,True
+Table AIV (average payoffs),DivSeason,payoff,0.030,0.030255945,True,0.030382455,True
+Table AIV (average payoffs),DivYieldST,payoff,0.024,0.02359823,True,0.023793731,True
+Table AIV (average payoffs),dNoa,payoff,0.008,0.0082549619,True,0.0081450062,True
+Table AIV (average payoffs),DolVol,payoff,0.008,0.0075563086,True,0.007450472,False
+Table AIV (average payoffs),DownRecomm,payoff,0.005,0.0049732106,True,0.0051133749,True
+Table AIV (average payoffs),EarningsConsistency,payoff,-0.005,-0.0050298502,True,-0.0047556426,True
+Table AIV (average payoffs),EarningsForecastDisparity,payoff,0.020,0.020302203,True,0.020280173,True
+Table AIV (average payoffs),EarningsStreak,payoff,0.030,0.030025941,True,0.030513173,False
+Table AIV (average payoffs),EarningsSurprise,payoff,0.018,0.017729333,True,0.017769825,True
+Table AIV (average payoffs),EarnSupBig,payoff,0.010,0.010010317,True,0.010255622,True
+Table AIV (average payoffs),EBM,payoff,0.032,0.031980411,True,0.031919084,True
+Table AIV (average payoffs),EntMult,payoff,-0.016,-0.016179124,True,-0.015903834,True
+Table AIV (average payoffs),EP,payoff,-0.016,-0.015834874,True,-0.015634704,True
+Table AIV (average payoffs),EquityDuration,payoff,-0.015,-0.015286642,True,-0.015152569,True
+Table AIV (average payoffs),ExchSwitch,payoff,0.014,0.013801126,True,0.013888321,True
+Table AIV (average payoffs),ExclExp,payoff,0.003,0.0033766262,True,0.0032891681,True
+Table AIV (average payoffs),FEPS,payoff,-0.005,-0.0045263748,True,-0.0044837047,False
+Table AIV (average payoffs),fgr5yrLag,payoff,-0.026,-0.025951305,True,-0.02589017,True
+Table AIV (average payoffs),FirmAge,payoff,-0.002,-0.0018330702,True,-0.0016016043,True
+Table AIV (average payoffs),FirmAgeMom,payoff,0.010,0.0099375739,True,0.010291007,True
+Table AIV (average payoffs),ForecastDispersion,payoff,-0.009,-0.0089248614,True,-0.0091164363,True
+Table AIV (average payoffs),FR,payoff,0.029,0.029185908,True,0.029003492,True
+Table AIV (average payoffs),Frontier,payoff,-0.001,-0.00082287936,True,-0.00026435002,False
+Table AIV (average payoffs),Governance,payoff,-0.004,-0.0039826647,True,-0.0040561203,True
+Table AIV (average payoffs),GP,payoff,0.016,0.01633508,True,0.016102558,True
+Table AIV (average payoffs),GrAdExp,payoff,0.006,0.0055337492,True,0.0055486996,True
+Table AIV (average payoffs),grcapx,payoff,0.006,0.0057665733,True,0.0057536255,True
+Table AIV (average payoffs),grcapx3y,payoff,0.006,0.0055240114,True,0.0054865387,False
+Table AIV (average payoffs),GrLTNOA,payoff,-0.014,-0.014221791,True,-0.013684139,True
+Table AIV (average payoffs),GrSaleToGrInv,payoff,0.007,0.0067980218,True,0.0067078769,True
+Table AIV (average payoffs),GrSaleToGrOverhead,payoff,-0.003,-0.0033346072,True,-0.0035588928,False
+Table AIV (average payoffs),Herf,payoff,-0.002,-0.0015032676,True,-0.0013420211,False
+Table AIV (average payoffs),HerfAsset,payoff,0.002,0.0015462048,True,0.0016825285,True
+Table AIV (average payoffs),HerfBE,payoff,-0.007,-0.0068308634,True,-0.0069981133,True
+Table AIV (average payoffs),High52,payoff,-0.022,-0.022267094,True,-0.022627887,False
+Table AIV (average payoffs),hire,payoff,-0.005,-0.0049787479,True,-0.0049600659,True
+Table AIV (average payoffs),IdioRisk,payoff,0.088,0.087858191,True,0.086747279,False
+Table AIV (average payoffs),IdioVol3F,payoff,0.106,0.10561721,True,0.10467619,False
+Table AIV (average payoffs),IdioVolAHT,payoff,0.083,0.082586106,True,0.084623805,False
+Table AIV (average payoffs),Illiquidity,payoff,0.058,0.058289984,True,0.058810045,False
+Table AIV (average payoffs),IndIPO,payoff,0.003,0.0025584554,True,0.0028783632,True
+Table AIV (average payoffs),IndMom,payoff,0.033,0.033489941,True,0.033339603,True
+Table AIV (average payoffs),IndRetBig,payoff,0.146,0.14563106,True,0.14664298,False
+Table AIV (average payoffs),IntanBM,payoff,0.024,0.024038086,True,0.023909559,True
+Table AIV (average payoffs),IntanCFP,payoff,0.016,0.01590918,True,0.015670867,True
+Table AIV (average payoffs),IntanEP,payoff,0.011,0.010907634,True,0.011003269,True
+Table AIV (average payoffs),IntanSP,payoff,-0.013,-0.013367199,True,-0.012950168,True
+Table AIV (average payoffs),IntMom,payoff,0.038,0.038139999,True,0.038248754,True
+Table AIV (average payoffs),Investment,payoff,0.012,0.011751294,True,0.012116915,True
+Table AIV (average payoffs),InvestPPEInv,payoff,-0.015,-0.014818807,True,-0.014627443,True
+Table AIV (average payoffs),InvGrowth,payoff,0.014,0.01364027,True,0.013635691,True
+Table AIV (average payoffs),IO_ShortInterest,payoff,0.006,0.0062337221,True,0.0063572515,True
+Table AIV (average payoffs),iomom_cust,payoff,0.021,0.021263827,True,0.021014626,True
+Table AIV (average payoffs),iomom_supp,payoff,0.012,0.011582602,True,0.011834272,True
+Table AIV (average payoffs),Leverage,payoff,-0.006,-0.0058567011,True,-0.0057385507,True
+Table AIV (average payoffs),LRreversal,payoff,-0.026,-0.025581747,True,-0.025863945,True
+Table AIV (average payoffs),MaxRet,payoff,-0.016,-0.015641845,True,-0.013742485,False
+Table AIV (average payoffs),MeanRankRevGrowth,payoff,-0.003,-0.0031724209,True,-0.0031999626,True
+Table AIV (average payoffs),Mom12m,payoff,0.105,0.10453721,True,0.10430377,False
+Table AIV (average payoffs),Mom12mOffSeason,payoff,0.016,0.015645814,True,0.016544088,False
+Table AIV (average payoffs),Mom6m,payoff,0.041,0.040550084,True,0.040671004,True
+Table AIV (average payoffs),Mom6mJunk,payoff,0.013,0.01343014,True,0.014025069,False
+Table AIV (average payoffs),MomOffSeason,payoff,0.056,0.055859858,True,0.055806477,True
+Table AIV (average payoffs),MomOffSeason06YrPlus,payoff,0.029,0.029335498,True,0.029453219,True
+Table AIV (average payoffs),MomOffSeason11YrPlus,payoff,0.010,0.0097357824,True,0.0098915539,True
+Table AIV (average payoffs),MomOffSeason16YrPlus,payoff,0.011,0.010623486,True,0.010556508,True
+Table AIV (average payoffs),MomRev,payoff,-0.001,-0.0013902549,True,-0.0013977872,True
+Table AIV (average payoffs),MomSeason,payoff,0.094,0.093840986,True,0.092898307,False
+Table AIV (average payoffs),MomSeason06YrPlus,payoff,0.047,0.046597777,True,0.046728893,True
+Table AIV (average payoffs),MomSeason11YrPlus,payoff,0.011,0.011229886,True,0.011255279,True
+Table AIV (average payoffs),MomSeason16YrPlus,payoff,0.004,0.0040888922,True,0.0040998233,True
+Table AIV (average payoffs),MomSeasonShort,payoff,0.038,0.037689168,True,0.038549621,False
+Table AIV (average payoffs),MomVol,payoff,-0.034,-0.033502963,True,-0.033377795,False
+Table AIV (average payoffs),MRreversal,payoff,0.027,0.027351331,True,0.027167372,True
+Table AIV (average payoffs),MS,payoff,0.004,0.0036698337,True,0.0036899467,True
+Table AIV (average payoffs),NetDebtFinance,payoff,-0.016,-0.015779035,True,-0.015527963,True
+Table AIV (average payoffs),NetDebtPrice,payoff,0.026,0.026117413,True,0.026095562,True
+Table AIV (average payoffs),NetEquityFinance,payoff,-0.006,-0.0063996293,True,-0.0064701048,True
+Table AIV (average payoffs),NetPayoutYield,payoff,-0.002,-0.0019459897,True,-0.0012138484,False
+Table AIV (average payoffs),NOA,payoff,0.006,0.0062060041,True,0.0065661772,False
+Table AIV (average payoffs),NumEarnIncrease,payoff,0.005,0.0048794883,True,0.0051425087,True
+Table AIV (average payoffs),OperProf,payoff,0.007,0.0067530732,True,0.0068525064,True
+Table AIV (average payoffs),OperProfRD,payoff,-0.007,-0.0068855315,True,-0.006851465,True
+Table AIV (average payoffs),OPLeverage,payoff,-0.002,-0.0022215351,True,-0.0020556406,True
+Table AIV (average payoffs),OptionVolume1,payoff,0.001,0.0006163121,True,0.00054422095,True
+Table AIV (average payoffs),OptionVolume2,payoff,0.019,0.018689484,True,0.01861993,True
+Table AIV (average payoffs),OrderBacklog,payoff,-0.014,-0.014118285,True,-0.013897078,True
+Table AIV (average payoffs),OrderBacklogChg,payoff,-0.002,-0.0024244658,True,-0.0025624525,False
+Table AIV (average payoffs),OrgCap,payoff,0.015,0.014584529,True,0.014760104,True
+Table AIV (average payoffs),OScore,payoff,-0.013,-0.012850617,True,-0.012495669,False
+Table AIV (average payoffs),PatentsRD,payoff,0.007,0.0072522056,True,0.0078310485,False
+Table AIV (average payoffs),PayoutYield,payoff,-0.004,-0.0041824063,True,-0.0041590973,True
+Table AIV (average payoffs),PctAcc,payoff,-0.008,-0.00761569,True,-0.0073518888,False
+Table AIV (average payoffs),PctTotAcc,payoff,0.029,0.028647308,True,0.028522435,True
+Table AIV (average payoffs),PredictedFE,payoff,0.005,0.0045593221,True,0.0046209125,True
+Table AIV (average payoffs),PriceDelayRsq,payoff,0.007,0.0069387272,True,0.0063859124,False
+Table AIV (average payoffs),PriceDelaySlope,payoff,0.008,0.0084832951,True,0.0079404063,True
+Table AIV (average payoffs),PriceDelayTstat,payoff,-0.001,-0.00057524256,True,-0.00061259918,True
+Table AIV (average payoffs),ProbInformedTrading,payoff,0.004,0.0040036246,True,0.0040153241,True
+Table AIV (average payoffs),PS,payoff,0.009,0.0085664165,True,0.0086973124,True
+Table AIV (average payoffs),RD,payoff,0.011,0.01138306,True,0.010866669,True
+Table AIV (average payoffs),RDAbility,payoff,0.000,-0.00039411998,True,-0.00028477063,True
+Table AIV (average payoffs),RDcap,payoff,0.035,0.035413976,True,0.035284758,True
+Table AIV (average payoffs),RDIPO,payoff,0.021,0.021143758,True,0.021257983,True
+Table AIV (average payoffs),RDS,payoff,0.002,0.001935183,True,0.0020248913,True
+Table AIV (average payoffs),realestate,payoff,0.014,0.013623164,True,0.013789423,True
+Table AIV (average payoffs),Recomm_ShortInterest,payoff,-0.002,-0.0017941031,True,-0.0016455946,True
+Table AIV (average payoffs),ResidualMomentum,payoff,-0.042,-0.042113595,True,-0.041551008,True
+Table AIV (average payoffs),retConglomerate,payoff,0.013,0.013114079,True,0.013111903,True
+Table AIV (average payoffs),ReturnSkew,payoff,-0.042,-0.042282927,True,-0.042253011,True
+Table AIV (average payoffs),ReturnSkew3F,payoff,-0.035,-0.034579062,True,-0.034551981,True
+Table AIV (average payoffs),REV6,payoff,-0.005,-0.0054675949,True,-0.0050464671,True
+Table AIV (average payoffs),RevenueSurprise,payoff,-0.009,-0.0086684975,True,-0.0085116339,True
+Table AIV (average payoffs),RIO_Disp,payoff,-0.002,-0.001625201,True,-0.0015777724,True
+Table AIV (average payoffs),RIO_MB,payoff,0.003,0.0027330425,True,0.0030630471,True
+Table AIV (average payoffs),RIO_Turnover,payoff,-0.009,-0.0087950202,True,-0.0087426333,True
+Table AIV (average payoffs),RIO_Volatility,payoff,0.008,0.0079248232,True,0.0082123834,True
+Table AIV (average payoffs),roaq,payoff,0.030,0.030488143,True,0.030137577,True
+Table AIV (average payoffs),RoE,payoff,0.008,0.0084690397,True,0.0085107533,False
+Table AIV (average payoffs),sfe,payoff,0.007,0.0066166623,True,0.00657864,True
+Table AIV (average payoffs),ShareIss1Y,payoff,0.003,0.0030910856,True,0.0032951367,True
+Table AIV (average payoffs),ShareIss5Y,payoff,-0.004,-0.0041496852,True,-0.0043037068,True
+Table AIV (average payoffs),ShareRepurchase,payoff,0.006,0.0064036799,True,0.0064556406,True
+Table AIV (average payoffs),ShareVol,payoff,0.007,0.0070984999,True,0.0066583041,True
+Table AIV (average payoffs),ShortInterest,payoff,0.022,0.0218846,True,0.021489821,False
+Table AIV (average payoffs),sinAlgo,payoff,0.010,0.0099865534,True,0.0099458497,True
+Table AIV (average payoffs),skew1,payoff,0.017,0.017471226,True,0.017487727,True
+Table AIV (average payoffs),SmileSlope,payoff,0.136,0.13609994,True,0.13638946,True
+Table AIV (average payoffs),SP,payoff,-0.002,-0.0022275306,True,-0.0032047053,False
+Table AIV (average payoffs),Spinoff,payoff,0.023,0.022980509,True,0.023279463,True
+Table AIV (average payoffs),std_turn,payoff,0.013,0.01293272,True,0.013197467,True
+Table AIV (average payoffs),SurpriseRD,payoff,-0.004,-0.0042940582,True,-0.0043166166,True
+Table AIV (average payoffs),tang,payoff,-0.029,-0.029326178,True,-0.028876959,True
+Table AIV (average payoffs),Tax,payoff,0.003,0.0033523597,True,0.003422167,True
+Table AIV (average payoffs),TotalAccruals,payoff,0.002,0.0019912712,True,0.0018575043,True
+Table AIV (average payoffs),TrendFactor,payoff,0.229,0.22876674,True,0.22799891,False
+Table AIV (average payoffs),UpRecomm,payoff,0.028,0.028418586,True,0.028264975,True
+Table AIV (average payoffs),VarCF,payoff,-0.017,-0.017015013,True,-0.01792469,False
+Table AIV (average payoffs),VolMkt,payoff,0.029,0.028766765,True,0.029408219,True
+Table AIV (average payoffs),VolSD,payoff,0.003,0.0028065242,True,0.0027348523,True
+Table AIV (average payoffs),VolumeTrend,payoff,0.006,0.0064420368,True,0.0068602164,False
+Table AIV (average payoffs),XFIN,payoff,0.018,0.017763331,True,0.017551373,True
+Table AIV (average payoffs),zerotrade,payoff,-0.030,-0.029943313,True,-0.029925686,True
+Table AIV (average payoffs),zerotradeAlt1,payoff,-0.020,-0.019737801,True,-0.019569515,True
+Table AIV (average payoffs),zerotradeAlt12,payoff,0.006,0.0060604815,True,0.0057058745,True
+Fn. 26 counts,Signals,|t| > 3,120,120,True,117,False
+Fn. 26 counts,Signals,Bonferroni,102,102,True,104,False
+Fn. 26 counts,Signals,|t| > 1.96,149,149,True,149,True
+Table 1 Panel A (S-WLS),1,vol,4.84,4.8438521,True,4.8438521,True
+Table 1 Panel A (S-WLS),1,r2csos,-37.01,-37.012199,True,-37.012199,True
+Table 1 Panel A (S-WLS),1,delta,0.07,0.067975009,True,0.067975009,True
+Table 1 Panel A (S-WLS),1,t_delta0,6.53,6.5263463,True,6.5263463,True
+Table 1 Panel A (S-WLS),1,t_delta1,-89.48,-89.484619,True,-89.484619,True
+Table 1 Panel A (S-WLS),1,r2csmz,2.63,2.6318909,True,2.6318909,True
+Table 1 Panel A (S-WLS),36,vol,1.22,1.2169957,True,1.2169957,True
+Table 1 Panel A (S-WLS),36,r2csos,-0.98,-0.97625749,True,-0.97625749,True
+Table 1 Panel A (S-WLS),36,delta,0.36,0.35693525,True,0.35693525,True
+Table 1 Panel A (S-WLS),36,t_delta0,7.90,7.9039922,True,7.9039922,True
+Table 1 Panel A (S-WLS),36,t_delta1,-14.24,-14.240058,True,-14.240058,True
+Table 1 Panel A (S-WLS),36,r2csmz,2.28,2.2823156,True,2.2823156,True
+Table 1 Panel A (S-WLS),60,vol,1.07,1.0694569,True,1.0694569,True
+Table 1 Panel A (S-WLS),60,r2csos,-0.53,-0.52893917,True,-0.52893917,True
+Table 1 Panel A (S-WLS),60,delta,0.42,0.42153007,True,0.42153007,True
+Table 1 Panel A (S-WLS),60,t_delta0,8.92,8.9159835,True,8.9159835,True
+Table 1 Panel A (S-WLS),60,t_delta1,-12.24,-12.235493,True,-12.235493,True
+Table 1 Panel A (S-WLS),60,r2csmz,1.94,1.9400247,True,1.9400247,True
+Table 1 Panel A (S-WLS),120,vol,0.94,0.94295075,True,0.94295075,True
+Table 1 Panel A (S-WLS),120,r2csos,-0.19,-0.19133563,True,-0.19133563,True
+Table 1 Panel A (S-WLS),120,delta,0.51,0.50708221,True,0.50708221,True
+Table 1 Panel A (S-WLS),120,t_delta0,10.41,10.40871,True,10.40871,True
+Table 1 Panel A (S-WLS),120,t_delta1,-10.12,-10.117961,True,-10.117961,True
+Table 1 Panel A (S-WLS),120,r2csmz,1.71,1.70783,True,1.70783,True
+Table 1 Panel A (S-WLS),all,vol,0.89,0.89491525,True,0.89491525,True
+Table 1 Panel A (S-WLS),all,r2csos,-0.03,-0.030344371,True,-0.030344371,True
+Table 1 Panel A (S-WLS),all,delta,0.56,0.55990009,True,0.55990009,True
+Table 1 Panel A (S-WLS),all,t_delta0,11.48,11.477776,True,11.477776,True
+Table 1 Panel A (S-WLS),all,t_delta1,-9.02,-9.0219099,True,-9.0219099,True
+Table 1 Panel A (S-WLS),all,r2csmz,1.65,1.6477633,True,1.6477633,True

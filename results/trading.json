@@ -1,0 +1,28 @@
+{
+ "assumed_cost_percent_per_side_micro_small_large_mega": [
+  1.0,
+  0.4,
+  0.15,
+  0.05
+ ],
+ "models": {
+  "e_lasso": {
+   "turnover_both_legs": 1.3989772175084885,
+   "gross_sharpe": 1.6481161772270436,
+   "net_sharpe_tiered": 1.2261648644569987,
+   "cost_percent_a_year": 5.422905164594467
+  },
+  "no_lasso_half": {
+   "turnover_both_legs": 1.3989823286254663,
+   "gross_sharpe": 1.645473832499027,
+   "net_sharpe_tiered": 1.2320789042199065,
+   "cost_percent_a_year": 5.448815343939123
+  },
+  "no_lasso_est": {
+   "turnover_both_legs": 1.3998205771087342,
+   "gross_sharpe": 1.66751680845301,
+   "net_sharpe_tiered": 1.2530494713432494,
+   "cost_percent_a_year": 5.460479990180937
+  }
+ }
+}

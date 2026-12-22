@@ -1,0 +1,20 @@
+{
+ "s_lasso_kept_median": 171.0,
+ "signals_available_median": 197.0,
+ "s_lasso_kept_p10_p90": [
+  140.0,
+  190.0
+ ],
+ "c_lasso_kept_median": 62.0,
+ "c_mean_signals_median": 197.0,
+ "averaged_slopes_nonzero_last_month": 207,
+ "averaged_slopes_available_last_month": 207,
+ "averaged_slopes_corr_last_month": 0.9590074054940522,
+ "averaged_slopes_norm_ratio_last_month": 0.8277657251425853,
+ "s_forecast_corr_median": 0.9970622544499552,
+ "c_forecast_corr_median": 0.9009870185015112,
+ "theta_mean": 0.48809038310713304,
+ "s_share_of_blend_variance_median": 0.9695227178680254,
+ "effective_stocks_median": 187.4995367139138,
+ "stocks_median": 4716.5
+}

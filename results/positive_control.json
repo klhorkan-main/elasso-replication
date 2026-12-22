@@ -1,0 +1,39 @@
+{
+ "5 signals planted": {
+  "seeds": 10,
+  "selector_gap_mean": 0.22069560434125185,
+  "selector_t_mean": 4.828545773252368,
+  "selector_corr_truth_mean": 0.9747304827235134,
+  "e_lasso_gap_mean": -0.014890711533063733,
+  "e_lasso_t_mean": -2.049141136583641,
+  "e_lasso_corr_truth_mean": 0.8225258194761086,
+  "selector_gap_sd": 0.05374376120783731,
+  "seeds_where_selection_helps": 10
+ },
+ "20 signals planted": {
+  "seeds": 10,
+  "selector_gap_mean": 0.12011138246977207,
+  "selector_t_mean": 2.5073155568838845,
+  "selector_corr_truth_mean": 0.8984231376952291,
+  "e_lasso_gap_mean": -0.016229623084283856,
+  "e_lasso_t_mean": -2.1770582880288316,
+  "e_lasso_corr_truth_mean": 0.8163942832055608,
+  "selector_gap_sd": 0.05418654339854117,
+  "seeds_where_selection_helps": 8
+ },
+ "real data": {
+  "best_no_lasso": "no_lasso_half",
+  "e_lasso_r2": 0.4479326981353921,
+  "no_lasso_half_r2": 0.46386934878521696,
+  "no_lasso_est_r2": 0.4632780059886149,
+  "selector_r2": -0.13408977717243117,
+  "e_lasso_sharpe": 1.6481161772270436,
+  "no_lasso_half_sharpe": 1.6454738324990272,
+  "no_lasso_est_sharpe": 1.66751680845301,
+  "selector_sharpe": 1.3248086843554827,
+  "e_lasso_gap": -0.01593665064982493,
+  "e_lasso_t": -1.8662566810616128,
+  "selector_gap": -0.5979591259576481,
+  "selector_t": -6.474981452841256
+ }
+}

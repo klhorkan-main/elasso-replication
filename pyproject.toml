@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "elasso-replication"
+version = "1.0.0"
+description = "Replication of Han, He, Rapach and Zhou (2024) and a test of what E-LASSO's LASSO steps add"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "GPL-2.0-only" }
+dependencies = ["numpy>=2.0", "pandas>=2.2", "pyarrow", "scipy", "numba", "joblib", "matplotlib"]
+
+[project.optional-dependencies]
+test = ["pytest", "scikit-learn", "statsmodels"]
+rebuild = ["sqlalchemy", "psycopg2-binary"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
