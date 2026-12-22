@@ -21,7 +21,7 @@ Both intervals sit inside ±0.10, the margin I set for calling two Sharpe ratios
 - In 1961–1969, before the paper's evaluation starts, E-LASSO was more accurate than the equal blend ($R^2_{\mathrm{CSOS}}$ 0.72 against 0.50, $t = 2.19$), though its Sharpe ratio was lower (1.90 against 2.22).
 - In small universes plain least squares breaks down and E-LASSO holds up better. Ridge regression, which selects nothing, matches E-LASSO's Sharpe ratio there, but in the largest 200 stocks its average $R^2_{\mathrm{CSOS}}$ turns negative (its median stays positive).
 - Stocks that delist during a month are left out of that month, as in the authors' file, so delisting returns are missing from every portfolio.
-- I chose this question after running many others on the same data, and the ±0.10 margin is my choice.
+- I chose this question after running many others on the same data, and the ±0.10 margin is my choice. I set it after seeing the main Sharpe ratios and before running the variants, so read the main comparison as descriptive.
 
 ## Layout
 
