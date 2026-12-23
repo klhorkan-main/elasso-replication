@@ -54,7 +54,8 @@ def summary():
     out = {}
     for k, g in d.groupby("k"):
         out[f"{k} signals planted"] = {"seeds": len(g), **{f"{a}_{b}_mean": g[f"{a}_{b}"].mean() for a in ("selector", "e_lasso") for b in ("gap", "t", "corr_truth")}, "selector_gap_sd": g["selector_gap"].std(),
-                                       "seeds_where_selection_helps": int(((g["selector_gap"] >= 0.05) & (g["selector_t"] >= 2)).sum())}
+                                       **{key: int(((g[f"{a}_gap"] >= 0.05) & (g[f"{a}_t"] >= 2)).sum())
+                                          for a, key in (("selector", "seeds_where_selection_helps"), ("e_lasso", "seeds_where_e_lasso_helps"))}}
     out["real data"] = gaps(arms(lasso_fit(), plain_fit())[1])
     save("positive_control.json", out)
 

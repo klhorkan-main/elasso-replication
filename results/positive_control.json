@@ -1,25 +1,27 @@
 {
  "5 signals planted": {
   "seeds": 10,
-  "selector_gap_mean": 0.22069560434125185,
-  "selector_t_mean": 4.828545773252368,
-  "selector_corr_truth_mean": 0.9747304827235134,
-  "e_lasso_gap_mean": -0.014890711533063733,
-  "e_lasso_t_mean": -2.049141136583641,
-  "e_lasso_corr_truth_mean": 0.8225258194761086,
-  "selector_gap_sd": 0.05374376120783731,
-  "seeds_where_selection_helps": 10
+  "selector_gap_mean": 0.23497094396758939,
+  "selector_t_mean": 5.215615291024483,
+  "selector_corr_truth_mean": 0.9816863244624183,
+  "e_lasso_gap_mean": -0.010616129747026453,
+  "e_lasso_t_mean": -1.5076764816697839,
+  "e_lasso_corr_truth_mean": 0.8308206182173509,
+  "selector_gap_sd": 0.05073923544350762,
+  "seeds_where_selection_helps": 10,
+  "seeds_where_e_lasso_helps": 0
  },
  "20 signals planted": {
   "seeds": 10,
-  "selector_gap_mean": 0.12011138246977207,
-  "selector_t_mean": 2.5073155568838845,
-  "selector_corr_truth_mean": 0.8984231376952291,
-  "e_lasso_gap_mean": -0.016229623084283856,
-  "e_lasso_t_mean": -2.1770582880288316,
-  "e_lasso_corr_truth_mean": 0.8163942832055608,
-  "selector_gap_sd": 0.05418654339854117,
-  "seeds_where_selection_helps": 8
+  "selector_gap_mean": 0.13466965328233824,
+  "selector_t_mean": 2.825027022336158,
+  "selector_corr_truth_mean": 0.9056461693443041,
+  "e_lasso_gap_mean": -0.011695403813598359,
+  "e_lasso_t_mean": -1.6376468417084937,
+  "e_lasso_corr_truth_mean": 0.8245852877451645,
+  "selector_gap_sd": 0.0609802051202208,
+  "seeds_where_selection_helps": 8,
+  "seeds_where_e_lasso_helps": 0
  },
  "real data": {
   "best_no_lasso": "no_lasso_half",

@@ -91,3 +91,27 @@ def test_planted_returns_leave_real_returns_alone_when_nothing_changes(market, m
     p, f = panel(), P.fit("wls", select=False, n_jobs=1)
     monkeypatch.setattr(S.np.random, "default_rng", lambda seed: type("Same", (), {"permutation": staticmethod(np.arange)}))
     assert np.allclose(S.planted_returns(np.nan_to_num(np.nanmean(f.coef[:, 1:], axis=0)), f, 0), p.ret)
+
+
+def test_a_signal_that_starts_late_gets_no_premium_when_none_is_planted(market):
+    """Signal 7 is priced in the real returns and missing for ten months. Its simulated slopes must average zero over donor draws."""
+    frames, months, names = make_frames()
+    for f in frames[10:]:
+        f["ret"] += 0.02 * f["x7"]
+    market(frames, months, names)
+    w = P.fit("wls", select=False, n_jobs=1)
+    assert np.nanmean(w.coef[:, 8]) > 1.5
+    draws = [np.nanmean(P.fit("wls", y=S.planted_returns(np.zeros(len(names)), w, seed), select=False, n_jobs=1).coef[:, 1:], axis=0) for seed in range(40)]
+    error = np.std(draws, axis=0, ddof=1) / np.sqrt(len(draws))
+    assert 0 < error[7] < 0.05 and abs(np.mean(draws, axis=0)[7]) < 3 * error[7]
+    assert np.allclose(np.array(draws)[:, :7], 0)
+
+
+def test_a_slope_missing_in_the_donor_month_leaves_only_the_planted_premium(market, monkeypatch):
+    """Donors run backwards, so month 35 draws month 4, before signal 7 starts."""
+    market(*make_frames())
+    w, beta = P.fit("wls", select=False, n_jobs=1), np.linspace(-1, 1, 8)
+    monkeypatch.setattr(S.np.random, "default_rng", lambda seed: type("Backwards", (), {"permutation": staticmethod(lambda n: np.arange(n)[::-1])}))
+    slopes = P.fit("wls", y=S.planted_returns(beta, w, 0), select=False, n_jobs=1).coef[35, 1:]
+    assert slopes[7] == pytest.approx(beta[7])
+    assert np.allclose(slopes[:7], (w.coef[4, 1:] - np.nanmean(w.coef[:, 1:], axis=0) + beta)[:7])

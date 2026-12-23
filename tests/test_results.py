@@ -25,3 +25,9 @@ def test_primary_comparison_is_equivalent_and_uses_the_reproduced_portfolio():
     assert abs(r["models"]["e_lasso"]["sharpe"] - printed) < 1e-6
     for k in ("vs_no_lasso_half", "vs_no_lasso_est"):
         assert r["primary"][k]["d_sharpe"]["equivalent"] and r["primary"][k]["d_r2csos"]["equivalent"]
+
+
+def test_eq14_comparison_uses_the_eq14_portfolio_and_is_not_equivalent():
+    r = load("comparison.json")["eq14"]
+    assert abs(r["model"]["sharpe"] - load("shift.json")["performance_eq14"]["sharpe"]) < 1e-9
+    assert not any(r[k]["d_sharpe"]["equivalent"] for k in ("vs_no_lasso_half", "vs_no_lasso_est"))

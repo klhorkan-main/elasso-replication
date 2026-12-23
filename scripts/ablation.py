@@ -2,7 +2,7 @@
 
   python scripts/ablation.py PART [PART ...]     (no argument runs every part; they are independent)
 
-  main         the comparison, the theta-window and decile variants, and the step-by-step factorial
+  main         the comparison, the same under eq. 14, the theta-window and decile variants, and the step-by-step factorial
   averaging    how the result depends on how many months of slopes are averaged
   mechanism    how much the LASSO selects, and how close the forecasts are with and without it
   slices       size groups, equal weights, subperiods, recessions
@@ -32,8 +32,8 @@ def summary(m: pd.DataFrame) -> dict:
     return {**E.performance(m["ls"]), **E.accuracy_row(m)}
 
 
-def against_both(m: dict) -> dict:
-    return {f"vs_{k}": I.compare(m["e_lasso"], m[k]) for k in ("no_lasso_half", "no_lasso_est")}
+def against_both(m: dict, model: str = "e_lasso") -> dict:
+    return {f"vs_{k}": I.compare(m[model], m[k]) for k in ("no_lasso_half", "no_lasso_est")}
 
 
 def main():
@@ -45,6 +45,8 @@ def main():
         out["variants"][f"theta_{win}_months"] = I.compare(E.evaluate(P.e_lasso(f, window=win)), E.evaluate(P.no_lasso(w, None, win)))
     d = {k: E.evaluate(v, breaks=E.DECILES)[["ls"]] for k, v in fc.items()}
     out["variants"] |= {"deciles_theta_half": I.compare(d["e_lasso"], d["no_lasso_half"]), "deciles_theta_est": I.compare(d["e_lasso"], d["no_lasso_est"])}
+    m["e_lasso_eq14"] = E.evaluate(P.e_lasso(f, "eq14"))
+    out["eq14"] = {"model": summary(m["e_lasso_eq14"]), **against_both(m, "e_lasso_eq14")}
     save("comparison.json", out)
 
     s = {"wls": P.s_forecast(w), "lasso": P.s_forecast(f)}

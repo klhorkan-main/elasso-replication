@@ -33,11 +33,12 @@ def equivalence():
     c, h = load("comparison.json"), load("holdout.json")
     v = c["variants"]
     rows = [(r"Main sample, $\theta=0.5$", c["primary"]["vs_no_lasso_half"]), (r"Main sample, $\theta$ estimated", c["primary"]["vs_no_lasso_est"]),
+            (r"Equation (14), $\theta=0.5$", c["eq14"]["vs_no_lasso_half"]), (r"Equation (14), $\theta$ estimated", c["eq14"]["vs_no_lasso_est"]),
             (r"$\theta$ averaged over 36 months", v["theta_36_months"]), (r"$\theta$ averaged over 60 months", v["theta_60_months"]), (r"$\theta$ averaged over 120 months", v["theta_120_months"]),
             (r"Decile sort, $\theta=0.5$", v["deciles_theta_half"]), (r"Decile sort, $\theta$ estimated", v["deciles_theta_est"]),
             (r"Rebuilt data, $\theta=0.5$", h["1970-2021"]["vs_no_lasso_half"]), (r"Rebuilt data, $\theta$ estimated", h["1970-2021"]["vs_no_lasso_est"]),
             (r"2022–2025, $\theta=0.5$", h["2022-2025"]["vs_no_lasso_half"]), (r"2022–2025, $\theta$ estimated", h["2022-2025"]["vs_no_lasso_est"])]
-    fig, ax = plt.subplots(figsize=(6.3, 3.6))
+    fig, ax = plt.subplots(figsize=(6.3, 4.1))
     ax.axvspan(-0.10, 0.10, color=BAND, zorder=0)
     ax.vlines(0, -0.6, len(rows) - 0.5, color="#9a9a9a", lw=0.7)
     for y, (_, r) in enumerate(reversed(rows)):

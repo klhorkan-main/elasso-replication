@@ -1,7 +1,8 @@
 """Positive control: simulated panels in which only k signals carry a premium, so a selector has something to find.
 
 Real returns keep their characteristics, sizes and residuals. Only the priced part is replaced: each month's estimated
-slopes are swapped for those of a randomly drawn month, less their full-sample mean, plus the planted premia.
+slopes are swapped for those of a randomly drawn month, less their full-sample mean, plus the planted premia. A signal that
+the drawn month lacks gets only its planted premium.
 """
 from __future__ import annotations
 
@@ -31,12 +32,13 @@ def planted_premia(k: int, seed: int) -> np.ndarray:
 
 def planted_returns(beta: np.ndarray, wls_fit: Fit, seed: int) -> np.ndarray:
     p = panel()
-    coef, mean = np.nan_to_num(wls_fit.coef[:, 1:]), np.nan_to_num(np.nanmean(wls_fit.coef[:, 1:], axis=0))
+    slopes = wls_fit.coef[:, 1:]
+    coef, noise = np.nan_to_num(slopes), np.nan_to_num(slopes - np.nanmean(slopes, axis=0))  # zero where a slope is missing
     donor = np.random.default_rng([20261108, seed]).permutation(len(p.months))
     y = np.empty_like(p.ret)
     for t in range(len(p.months)):
         cols, r = np.flatnonzero(p.avail[t]), p.rows(t)
-        y[r] = p.ret[r] + p.block(t, cols) @ (coef[donor[t], cols] - coef[t, cols] - mean[cols] + beta[cols])
+        y[r] = p.ret[r] + p.block(t, cols) @ (noise[donor[t], cols] - coef[t, cols] + beta[cols])
     return y
 
 
