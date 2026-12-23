@@ -1,5 +1,7 @@
 # E-LASSO without the LASSO
 
+[![tests](https://github.com/klhorkan-main/elasso-replication/actions/workflows/tests.yml/badge.svg)](https://github.com/klhorkan-main/elasso-replication/actions/workflows/tests.yml)
+
 A replication of Han, He, Rapach and Zhou (2024), "Cross-sectional expected returns: new Fama–MacBeth regressions in the era of machine learning," *Review of Finance* 28(6), 1807–1831 ([doi:10.1093/rof/rfae027](https://doi.org/10.1093/rof/rfae027)), and a test of what its LASSO steps add.
 
 **The replication.** The code reproduces the 314 numbers I checked (Table 1, the encompassing test, Table 3, footnote 26, and appendix Tables AIII and AIV) to the printed digit, by following the authors' published R code. That code pairs each combination weight with the next signal in the list rather than its own. With the pairing the paper describes (eq. 14), 231 of the 314 match, and the Sharpe ratio is 1.63 instead of 1.65.
@@ -18,7 +20,7 @@ The first LASSO's AICc penalty keeps 171 of 197 signals in the median month, so 
 
 **What this doesn't show.**
 - The result covers this signal set, this penalty rule and a universe of thousands of stocks.
-- In 2022–2025, on rebuilt data, E-LASSO leads both versions by 0.24 of Sharpe ratio (90% intervals [−0.01, 0.50] and [0.02, 0.46]). This sits on the boundary of the rule I set in advance, which asks for $t \ge 2$ to say that the LASSO adds. Against the equal blend, the primary comparison, $t = 2.001$, which meets it so narrowly that another machine could land on the other side. Against the estimated blend $t = 1.92$, a tie. I don't read that as a finding either way:
+- In 2022–2025, on rebuilt data, E-LASSO leads both versions by 0.24 of Sharpe ratio (90% intervals [−0.01, 0.50] and [0.02, 0.46]). This sits on the boundary of the rule I set in advance, which asks for $t \ge 2$ to say that the LASSO adds. Against the equal blend, the primary comparison, $t = 2.001$, which meets it so narrowly that another machine could land on the other side. Against the estimated blend $t = 1.92$, a tie. The $t$-statistics for 2022–2025 test the difference in mean monthly returns (Newey–West, 12 lags), while the intervals are for the difference in Sharpe ratios, so the two need not agree. I don't read this as a finding either way:
   - both miss the stricter cutoff of 2.39 that I had also set, and both are below 2 with six lags or fewer;
   - without 2025 the result is a tie (gaps 0.22 and 0.16, $t = 1.38$ and $1.03$);
   - dropping one month takes $t$ below 2 in 28 of 48 cases against the equal blend and in 35 against the estimated blend;
