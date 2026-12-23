@@ -1,0 +1,319 @@
+{
+ "status": "SUPERSEDED. Do not cite these numbers as results. The corrected results are in holdout.json.",
+ "what_this_is": "The results on rebuilt data as published up to commit 8d5dd19, before two signal names were corrected. They are kept because the verdict for 2022-2025 under the preset rule was \"tie holds\" in both comparisons. With the corrected names the primary comparison falls on the boundary of the rule (t = 2.001, where the rule asks for 2) and the other is still a tie.",
+ "what_changed": "rebuild/build_panel.py had two signal names swapped: it took the authors' zerotrade (a 6-month average) from zerotrade1M and their zerotradeAlt1 (1-month) from zerotrade6M. Both signals were in the panel, each under the other's name, so the correction exchanges two columns. The order of the columns affects E-LASSO in two ways. The authors' code gives each signal the C-LASSO result of the next signal in the list, which matters only for E-LASSO as they coded it. The LASSO solver also stops at a tolerance, so its fits depend slightly on the order, which matters for E-LASSO under equation (14) too. The versions without the LASSO are unchanged. The correction was made after these numbers had been seen, and after the shortcut check below. The reason for it is that the authors' zerotradeAlt1 and the release's zerotrade1M have a rank correlation of 1.000, and that the documentation of the March 2022 release defines the names this way.",
+ "what_can_be_checked": "Everything here except shortcut_check follows from results/holdout.json and results/monthly_series_rebuilt.csv in commit 8d5dd19.",
+ "conventions": "As in holdout_superseded_build.json, which also has the rule.",
+ "1970-2021": {
+  "vs_no_lasso_half": {
+   "months": 624,
+   "sharpe": [
+    1.5907118066612833,
+    1.6183963564986827
+   ],
+   "sharpe_gap": -0.02768454983739943,
+   "paired_mean_t": {
+    "lag0": -0.5397670744616496,
+    "lag3": -0.54611436653255,
+    "lag6": -0.5391250223088743,
+    "lag12": -0.5231206471397772
+   },
+   "d_sharpe": {
+    "est": -0.027706759668358165,
+    "se": 0.04876505152981302,
+    "t": -0.568168366466697,
+    "ci90": [
+     -0.10791813154564656,
+     0.05250461220893022
+    ]
+   },
+   "r2csos": [
+    0.4369011255954556,
+    0.4117393961628203
+   ],
+   "r2csos_gap": 0.025161729432635234,
+   "r2csos_gap_t": 0.9950206380844286
+  },
+  "vs_no_lasso_est": {
+   "months": 624,
+   "sharpe": [
+    1.5907118066612833,
+    1.611296833858353
+   ],
+   "sharpe_gap": -0.020585027197069783,
+   "paired_mean_t": {
+    "lag0": -0.9721638834688081,
+    "lag3": -1.0058475975749175,
+    "lag6": -0.9953515113012191,
+    "lag12": -0.9454546894093171
+   },
+   "d_sharpe": {
+    "est": -0.02060154146141609,
+    "se": 0.049852571596451636,
+    "t": -0.4132493229874314,
+    "ci90": [
+     -0.10260172466469751,
+     0.06139864174186534
+    ]
+   },
+   "r2csos": [
+    0.4369011255954556,
+    0.4278694347833012
+   ],
+   "r2csos_gap": 0.009031690812154415,
+   "r2csos_gap_t": 0.4843148453890147
+  }
+ },
+ "2022-2025": {
+  "vs_no_lasso_half": {
+   "months": 48,
+   "sharpe": [
+    0.8471856271506234,
+    0.6184265483355077
+   ],
+   "sharpe_gap": 0.2287590788151157,
+   "paired_mean_t": {
+    "lag0": 1.223382113548251,
+    "lag3": 1.37796936898816,
+    "lag6": 1.7001558976702897,
+    "lag12": 1.928257330501693
+   },
+   "d_sharpe": {
+    "est": 0.23117987722266825,
+    "se": 0.15323045685694328,
+    "t": 1.508707093645873,
+    "ci90": [
+     -0.02086179549790601,
+     0.4832215499432425
+    ]
+   },
+   "r2csos": [
+    0.20204782195870816,
+    0.20481294393053492
+   ],
+   "r2csos_gap": -0.002765121971826804,
+   "r2csos_gap_t": -0.06368089620607241,
+   "verdict": "tie holds"
+  },
+  "vs_no_lasso_est": {
+   "months": 48,
+   "sharpe": [
+    0.8471856271506234,
+    0.6201350491177815
+   ],
+   "sharpe_gap": 0.2270505780328419,
+   "paired_mean_t": {
+    "lag0": 1.2248331405780792,
+    "lag3": 1.4360156412514733,
+    "lag6": 1.6551526719343044,
+    "lag12": 1.853963758960999
+   },
+   "d_sharpe": {
+    "est": 0.22945329656354563,
+    "se": 0.13200997532102632,
+    "t": 1.7381511965709664,
+    "ci90": [
+     0.012316209862981153,
+     0.4465903832641101
+    ]
+   },
+   "r2csos": [
+    0.20204782195870816,
+    0.21009987646857128
+   ],
+   "r2csos_gap": -0.008052054509863136,
+   "r2csos_gap_t": -0.1677072368496269,
+   "verdict": "tie holds"
+  }
+ },
+ "2022-2024": {
+  "vs_no_lasso_half": {
+   "months": 36,
+   "sharpe": [
+    0.3427309818873264,
+    0.13638663902659914
+   ],
+   "sharpe_gap": 0.20634434286072728,
+   "paired_mean_t": {
+    "lag0": 0.8492163042190476,
+    "lag3": 0.9705126968904031,
+    "lag6": 1.1397145372100588,
+    "lag12": 1.3341164900652094
+   },
+   "d_sharpe": {
+    "est": 0.20927135916948414,
+    "se": 0.17551589907719112,
+    "t": 1.192321380967587,
+    "ci90": [
+     -0.07942660401528223,
+     0.4979693223542505
+    ]
+   },
+   "r2csos": [
+    0.1241654888052134,
+    0.16907881406896683
+   ],
+   "r2csos_gap": -0.04491332526375342,
+   "r2csos_gap_t": -1.0957788656773626,
+   "verdict": "tie holds"
+  },
+  "vs_no_lasso_est": {
+   "months": 36,
+   "sharpe": [
+    0.3427309818873264,
+    0.19515841399835024
+   ],
+   "sharpe_gap": 0.14757256788897619,
+   "paired_mean_t": {
+    "lag0": 0.6143281246286512,
+    "lag3": 0.7751586336093601,
+    "lag6": 0.8341576247073312,
+    "lag12": 0.9777393967899161
+   },
+   "d_sharpe": {
+    "est": 0.1496659003590973,
+    "se": 0.1544740492821363,
+    "t": 0.9688740669039029,
+    "ci90": [
+     -0.10442129987250506,
+     0.4037531005906997
+    ]
+   },
+   "r2csos": [
+    0.1241654888052134,
+    0.17924515711713765
+   ],
+   "r2csos_gap": -0.0550796683119242,
+   "r2csos_gap_t": -1.236816684820017,
+   "verdict": "tie holds"
+  }
+ },
+ "shortcut_check": {
+  "what_this_is": "A look at the same months, made before the full rerun, to see what the correction does. It corrected the names but kept the LASSO slopes fitted in the old column order, so it isn't the pipeline as specified and was never a candidate for the main result. The full rerun, in holdout.json, fits the slopes again.",
+  "what_can_be_checked": "How these numbers compare with the rule and with holdout.json. The monthly returns behind them are not included.",
+  "2022-2025": {
+   "vs_no_lasso_half": {
+    "months": 48,
+    "sharpe": [
+     0.8880822518521216,
+     0.6184265483355077
+    ],
+    "sharpe_gap": 0.26965570351661394,
+    "paired_mean_t": {
+     "lag0": 1.4629619254486181,
+     "lag3": 1.6222639027410795,
+     "lag6": 1.9748470894439922,
+     "lag12": 2.214682204022707
+    },
+    "d_sharpe": {
+     "est": 0.272509282491672,
+     "se": 0.15629010061781323,
+     "t": 1.7436119204891767,
+     "ci90": [
+      0.015434943633851395,
+      0.5295836213494927
+     ]
+    },
+    "r2csos": [
+     0.19918194852770602,
+     0.20481294393053492
+    ],
+    "r2csos_gap": -0.005630995402828891,
+    "r2csos_gap_t": -0.13446940188123155,
+    "verdict": "the LASSO adds"
+   },
+   "vs_no_lasso_est": {
+    "months": 48,
+    "sharpe": [
+     0.8880822518521216,
+     0.6201350491177815
+    ],
+    "sharpe_gap": 0.26794720273434014,
+    "paired_mean_t": {
+     "lag0": 1.4702679969945693,
+     "lag3": 1.6812632902393714,
+     "lag6": 1.8880480492196186,
+     "lag12": 2.060199541573652
+    },
+    "d_sharpe": {
+     "est": 0.2707827018325494,
+     "se": 0.1384088818735364,
+     "t": 1.9563968595596515,
+     "ci90": [
+      0.04312035048056517,
+      0.4984450531845336
+     ]
+    },
+    "r2csos": [
+     0.19918194852770602,
+     0.21009987646857128
+    ],
+    "r2csos_gap": -0.010917927940865222,
+    "r2csos_gap_t": -0.237201841130435,
+    "verdict": "the LASSO adds"
+   }
+  },
+  "2022-2024": {
+   "vs_no_lasso_half": {
+    "months": 36,
+    "sharpe": [
+     0.3567776574370966,
+     0.13638663902659914
+    ],
+    "sharpe_gap": 0.22039101841049746,
+    "paired_mean_t": {
+     "lag0": 0.9117048356532345,
+     "lag3": 1.0382640432691188,
+     "lag6": 1.2264264961735636,
+     "lag12": 1.4296798056353073
+    },
+    "d_sharpe": {
+     "est": 0.22351728829629924,
+     "se": 0.17680942841552233,
+     "t": 1.264170640103016,
+     "ci90": [
+      -0.06730834131218932,
+      0.5143429179047878
+     ]
+    },
+    "r2csos": [
+     0.1260723276026178,
+     0.16907881406896683
+    ],
+    "r2csos_gap": -0.043006486466349046,
+    "r2csos_gap_t": -1.0316884779192983,
+    "verdict": "tie holds"
+   },
+   "vs_no_lasso_est": {
+    "months": 36,
+    "sharpe": [
+     0.3567776574370966,
+     0.19515841399835024
+    ],
+    "sharpe_gap": 0.16161924343874637,
+    "paired_mean_t": {
+     "lag0": 0.6852800244095767,
+     "lag3": 0.856302707321665,
+     "lag6": 0.9269836762311116,
+     "lag12": 1.0798152832322903
+    },
+    "d_sharpe": {
+     "est": 0.1639118294859124,
+     "se": 0.15588851540472184,
+     "t": 1.0514682820627306,
+     "ci90": [
+      -0.0925019604776248,
+      0.4203256194494496
+     ]
+    },
+    "r2csos": [
+     0.1260723276026178,
+     0.17924515711713765
+    ],
+    "r2csos_gap": -0.05317282951451982,
+    "r2csos_gap_t": -1.1865284673922978,
+    "verdict": "tie holds"
+   }
+  }
+ }
+}

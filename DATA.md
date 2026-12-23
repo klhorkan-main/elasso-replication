@@ -21,7 +21,7 @@ Files go under `data/`, or wherever `ELASSO_DATA` points.
 
 1. `pip install -e ".[rebuild]"`, then `python rebuild/pull_wrds.py`. This needs a WRDS account with CRSP access.
 2. Download the October 2026 release of [Open Source Asset Pricing](https://www.openassetpricing.com/): the stock-level predictors as `data/osap/Predictors.parquet`, and `data/osap/SignalDoc.csv`.
-3. `python rebuild/build_panel.py 202512 data/panel_rebuilt`
+3. `python rebuild/build_panel.py 202512 data/panel_rebuilt`. It first compares each signal with the authors' panel and stops if a name looks wrong, a signal is missing or its sign is reversed.
 4. `ELASSO_PANEL=data/panel_rebuilt python scripts/holdout.py`
 
 Expect differences in the third decimal between machines. In February 1967 only three stocks have a value for `IntanBM`, all of them rounding error around zero, and standardizing turns that into large scores. I left the rule as it was because I had already seen the 2022–2025 results.

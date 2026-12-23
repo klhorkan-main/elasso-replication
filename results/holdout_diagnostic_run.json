@@ -1,0 +1,90 @@
+{
+ "status": "DIAGNOSIS ONLY. Do not cite these numbers as results. The corrected results are in holdout.json.",
+ "what_this_is": "Summary numbers for 2022-2025 from a third, partial run, made to find out why the first build (holdout_superseded_build.json) and the second (holdout_swapped_names.json) give different verdicts. It was never a candidate for the main result.",
+ "what_it_does": "Infinite signal values are treated as missing, as in the second build, but each signal the first build had lost for whole months is left out in those same months. In 2022-2025 that removes grcapx and InvGrowth in all 48 months. The other five (CashProd, GrAdExp and the three zerotrade signals) are left out only in months before 2006.",
+ "signal_names": "This run also used the two swapped signal names described in holdout_swapped_names.json. It was not rerun with the names corrected.",
+ "when": "The step was planned before the second build's 2022-2025 results were read. Its final design, with seven signals and not only the two missing from 2022 on, was settled after they were read.",
+ "what_can_be_checked": "How these numbers compare with the rule. The monthly returns behind them are not included, so they cannot be recomputed from this repository.",
+ "conventions": "Gaps are E-LASSO minus the version named. The t-statistics are for the mean of the paired monthly difference, with 12 Newey-West lags. The rule is in holdout_superseded_build.json.",
+ "infinite_values": {
+  "what_this_is": "Infinite values in the October 2026 signal release, over all stock-months from 1960 to 2021 in the release, and how many of them have a number in the March 2022 release, which the authors' panel matches closely.",
+  "1960-2021": {
+   "signals": 38,
+   "infinite_in_2026_release": 1151064,
+   "with_a_number_in_2022_release": 38
+  },
+  "2015-2021": {
+   "signals": 15,
+   "infinite_in_2026_release": 19937,
+   "with_a_number_in_2022_release": 0
+  }
+ },
+ "2022-2025": {
+  "vs_no_lasso_half": {
+   "months": 48,
+   "sharpe": [
+    0.7156180242186446,
+    0.65340572932741
+   ],
+   "sharpe_gap": 0.06221229489123459,
+   "paired_mean_t_lag12": 1.2697600153256743,
+   "r2csos": [
+    0.20279723762464674,
+    0.2044274730019192
+   ],
+   "r2csos_gap": -0.001630235377272471,
+   "r2csos_gap_t": -0.03745737809125428,
+   "verdict": "tie holds"
+  },
+  "vs_no_lasso_est": {
+   "months": 48,
+   "sharpe": [
+    0.7156180242186446,
+    0.661771910810355
+   ],
+   "sharpe_gap": 0.0538461134082896,
+   "paired_mean_t_lag12": 0.6438835973959819,
+   "r2csos": [
+    0.20279723762464674,
+    0.20973175403254243
+   ],
+   "r2csos_gap": -0.006934516407895691,
+   "r2csos_gap_t": -0.1461423059915509,
+   "verdict": "tie holds"
+  }
+ },
+ "2022-2024": {
+  "vs_no_lasso_half": {
+   "months": 36,
+   "sharpe": [
+    0.22598974169423192,
+    0.1904930215738136
+   ],
+   "sharpe_gap": 0.035496720120418324,
+   "paired_mean_t_lag12": 0.6211474208703485,
+   "r2csos": [
+    0.12180909951109088,
+    0.16823978850067337
+   ],
+   "r2csos_gap": -0.04643068898958248,
+   "r2csos_gap_t": -1.1803487820213756,
+   "verdict": "tie holds"
+  },
+  "vs_no_lasso_est": {
+   "months": 36,
+   "sharpe": [
+    0.22598974169423192,
+    0.19319048380639428
+   ],
+   "sharpe_gap": 0.032799257887837635,
+   "paired_mean_t_lag12": 0.26878725967324585,
+   "r2csos": [
+    0.12180909951109088,
+    0.17827142342667787
+   ],
+   "r2csos_gap": -0.05646232391558699,
+   "r2csos_gap_t": -1.3519976550379815,
+   "verdict": "tie holds"
+  }
+ }
+}

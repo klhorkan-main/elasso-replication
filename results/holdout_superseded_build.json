@@ -1,0 +1,148 @@
+{
+ "status": "SUPERSEDED. Do not cite these numbers as results. The corrected results are in holdout.json.",
+ "what_this_is": "Summary numbers for 2022-2025 from the first build of the rebuilt panel, kept because its verdict under the preset rule, in the primary comparison, was \"the LASSO adds\", while the second build (holdout_swapped_names.json) gave \"tie holds\".",
+ "what_changed": "The October 2026 signal release has infinite values in 38 signals (18 from 2022 on). This build left them in: where they were common the signal was lost for the month, and elsewhere they were clipped to the 1st or 99th percentile. Every later build treats them as missing (rebuild/build_panel.py). That correction was made after these numbers had been seen.",
+ "signal_names": "This run also used the two swapped signal names described in holdout_swapped_names.json. It was not rerun with the names corrected.",
+ "code": "This run used an earlier version of the code. With the infinite values treated as missing, that version gives the 2022-2025 Sharpe ratios in holdout_swapped_names.json to within 0.001.",
+ "what_can_be_checked": "How these numbers compare with the rule and with the later builds. The monthly returns behind them are not included, so the numbers themselves cannot be recomputed from this repository.",
+ "rule": {
+  "the LASSO adds": "E-LASSO is ahead by at least 0.15 of Sharpe ratio or 0.05 of R2_CSOS, with a t-statistic of at least 2 on the paired monthly difference.",
+  "tie holds": "The Sharpe gap is at most 0.25 and the R2_CSOS gap at most 0.10 in absolute value, and the t-statistic for returns is below 2 in absolute value.",
+  "inconclusive": "Anything else.",
+  "note": "Set before any month from 2022 on was read, for 2022-2025 and for 2022-2024. A stricter bar of |t| >= 2.39 was to be reported alongside, because three main tests were planned on these months.",
+  "sharpe_gap": 0.15,
+  "r2csos_gap": 0.05,
+  "tie_sharpe_gap": 0.25,
+  "tie_r2csos_gap": 0.1,
+  "t": 2,
+  "stricter_t": 2.39,
+  "primary_comparison": "no_lasso_half",
+  "lags": 12,
+  "lags_note": "The rule did not name a lag length. 12 is the convention used throughout."
+ },
+ "conventions": "Gaps are E-LASSO minus the version named. sharpe_gap is the difference of the two Sharpe ratios; d_sharpe is the Ledoit-Wolf estimate, as in holdout.json.",
+ "2022-2025": {
+  "vs_no_lasso_half": {
+   "months": 48,
+   "sharpe": [
+    0.8251671411064702,
+    0.5697102198177667
+   ],
+   "sharpe_gap": 0.25545692128870345,
+   "paired_mean_t": {
+    "lag0": 1.5293031934935595,
+    "lag3": 1.7188729867559622,
+    "lag6": 2.1853332179780374,
+    "lag12": 2.5330327666782524
+   },
+   "d_sharpe": {
+    "est": 0.2581602444156243,
+    "se": 0.10216628915931585,
+    "t": 2.526863278875236,
+    "ci90": [
+     0.09011165313975075,
+     0.4262088356914978
+    ]
+   },
+   "r2csos": [
+    0.19869930992612514,
+    0.20697352055518078
+   ],
+   "r2csos_gap": -0.008274210629055645,
+   "r2csos_gap_t": -0.19099837074946538,
+   "verdict": "the LASSO adds"
+  },
+  "vs_no_lasso_est": {
+   "months": 48,
+   "sharpe": [
+    0.8251671411064702,
+    0.6125801032256123
+   ],
+   "sharpe_gap": 0.21258703788085787,
+   "paired_mean_t": {
+    "lag0": 1.181182266504451,
+    "lag3": 1.2560468752215266,
+    "lag6": 1.5172330371753038,
+    "lag12": 1.9705579430470526
+   },
+   "d_sharpe": {
+    "est": 0.21483669881424625,
+    "se": 0.11024809770939407,
+    "t": 1.948665811727111,
+    "ci90": [
+     0.03349471543244911,
+     0.39617868219604335
+    ]
+   },
+   "r2csos": [
+    0.19869930992612514,
+    0.21203751372072766
+   ],
+   "r2csos_gap": -0.013338203794602516,
+   "r2csos_gap_t": -0.28101332041097754,
+   "verdict": "tie holds"
+  }
+ },
+ "2022-2024": {
+  "vs_no_lasso_half": {
+   "months": 36,
+   "sharpe": [
+    0.3375990091789056,
+    0.12489435966688404
+   ],
+   "sharpe_gap": 0.21270464951202156,
+   "paired_mean_t": {
+    "lag0": 1.0596928973125712,
+    "lag3": 1.337580551866738,
+    "lag6": 1.6065031033722639,
+    "lag12": 1.9253723045235296
+   },
+   "d_sharpe": {
+    "est": 0.21572188744274745,
+    "se": 0.12067359595671139,
+    "t": 1.7876477926466388,
+    "ci90": [
+     0.017231485456074225,
+     0.4142122894294207
+    ]
+   },
+   "r2csos": [
+    0.11882423836532292,
+    0.1700843073986519
+   ],
+   "r2csos_gap": -0.051260069033328984,
+   "r2csos_gap_t": -1.2802822623962522,
+   "verdict": "tie holds"
+  },
+  "vs_no_lasso_est": {
+   "months": 36,
+   "sharpe": [
+    0.3375990091789056,
+    0.13891666384314816
+   ],
+   "sharpe_gap": 0.19868234533575746,
+   "paired_mean_t": {
+    "lag0": 0.9616478061684137,
+    "lag3": 1.1361157310298613,
+    "lag6": 1.255645516521429,
+    "lag12": 1.6073588333673912
+   },
+   "d_sharpe": {
+    "est": 0.201500675399947,
+    "se": 0.12766408754140784,
+    "t": 1.5783661582556665,
+    "ci90": [
+     -0.008488062023987941,
+     0.41148941282388196
+    ]
+   },
+   "r2csos": [
+    0.11882423836532292,
+    0.17987133433796065
+   ],
+   "r2csos_gap": -0.06104709597263773,
+   "r2csos_gap_t": -1.416268218573289,
+   "verdict": "tie holds"
+  }
+ }
+}

@@ -14,7 +14,11 @@ comparing with the authors' file on 2015-2021. Known differences from it:
     returns are missing from every portfolio, as in their file;
   - their common-equity screen isn't applied. Each timing we tried dropped about 3% of the stocks in their file. Requiring a
     return in the prior month keeps nearly all of them and removes most of the extra ones;
-  - IdioRisk isn't in the 2026.10 signal release, so it's missing throughout.
+  - IdioRisk isn't in the 2026.10 signal release, so it's missing throughout;
+  - the authors' file matches the 2022.03 release, and some signals changed after it. BM is defined differently, for example,
+    and REV6 covers many more stocks. On the 2022.03 release, with its own names, every signal that build_month makes has a
+    median rank correlation of 1.000 with theirs over the eight months we tried (1975 to 2020). The one poor match is
+    ChangeInRecommendation in June 2020, at 0.62.
 """
 import sys
 from functools import lru_cache
@@ -29,8 +33,11 @@ from elasso import config as C
 from elasso.panel import panel, write_panel
 
 CRSP, OSAP = C.DATA / "crsp", C.DATA / "osap"
-# Our panel's names on the left, Chen-Zimmermann's on the right
-ALIAS = {"zerotrade": "zerotrade1M", "zerotradeAlt1": "zerotrade6M", "zerotradeAlt12": "zerotrade12M"}
+# The authors' names (from the 2022.03 release) on the left, the 2026.10 release's on the right. The 2022.03 documentation
+# defines zerotrade as the 6-month average and zerotradeAlt1 as the 1-month one. An earlier version had these two swapped.
+ALIAS = {"zerotrade": "zerotrade6M", "zerotradeAlt1": "zerotrade1M", "zerotradeAlt12": "zerotrade12M"}
+CHECK_MONTHS = pd.to_datetime([f"{y}-06-01" for y in range(1965, 2021, 5)])
+NOT_IN_RELEASE = ("IdioRisk",)
 FROM_CRSP = ("LogPrice", "LogSize", "ShortTermReversal")
 LAST_LEGACY = 202412  # the legacy CRSP monthly file ends here; later months use the v2 file
 
@@ -82,7 +89,7 @@ def documentation() -> pd.DataFrame:
 
 def standardize(v: pd.Series, winsorize: bool) -> pd.Series:
     """Winsorize at 1% and 99%, fill missing values with the mean (median for 0/1 signals), scale to mean 0 and sd 1."""
-    v = v.astype(float).replace([np.inf, -np.inf], np.nan)  # the 2026.10 release has infinities in 15 signals
+    v = v.astype(float).replace([np.inf, -np.inf], np.nan)  # the 2026.10 release has infinities in 38 signals
     if v.notna().sum() == 0:
         return v
     if winsorize:  # the authors' file leaves the lower tail alone when the month's minimum is positive
@@ -117,7 +124,55 @@ def build_month(date: pd.Timestamp, names: list[str]) -> pd.DataFrame:
     return pd.DataFrame(out)
 
 
+def rank_correlations(theirs: pd.DataFrame, ours: pd.DataFrame) -> pd.DataFrame:
+    """Every signal of theirs (rows) against every signal of ours (columns), on the stocks in both. Index: permno."""
+    both = theirs.index.intersection(ours.index)
+    a, b = theirs.loc[both].rank(), ours.loc[both].rank()
+    with np.errstate(all="ignore"):  # a signal that is missing or constant this month gives NaN
+        c = np.corrcoef(a.to_numpy(), b.to_numpy(), rowvar=False)[: a.shape[1], a.shape[1] :]
+    return pd.DataFrame(c, index=a.columns, columns=b.columns)
+
+
+def mislabeled(corr: pd.DataFrame) -> dict[str, str]:
+    """Signals of theirs that one of ours matches at 0.95 or more under another name, and at least 0.02 better than under
+    their own. Signals that changed between releases match nothing that closely, so they don't show up here."""
+    best, own = corr.max(axis=1), pd.Series(np.diag(corr), index=corr.index)
+    wrong = (best >= 0.95) & (best - own >= 0.02)  # False when we don't have the signal at all, as with IdioRisk
+    return {n: corr.loc[n].idxmax() for n in corr.index[wrong]}
+
+
+def unmatched(corr: pd.DataFrame) -> list[str]:
+    """Signals with no usable match under their own name (except those the release lacks), or with the opposite sign."""
+    own = pd.Series(np.diag(corr), index=corr.index).drop(list(NOT_IN_RELEASE), errors="ignore")
+    return own.index[own.isna() | (own < 0)].tolist()
+
+
+def check_names(months: pd.DatetimeIndex = CHECK_MONTHS) -> None:
+    """Stop if a signal of the authors' panel looks like another signal of ours, has no counterpart or has the opposite sign.
+    Uses no returns.
+
+    Writes results/signal_match.csv: how closely each signal matches under its own name, and the best match under another.
+    """
+    q = panel()
+    found = []
+    for m in months:
+        t = q.months.index(m)
+        theirs = pd.DataFrame(q.block(t, np.arange(len(q.names))), index=q.permno[q.rows(t)].astype("int64"), columns=q.names)
+        found.append(rank_correlations(theirs, build_month(m, q.names).set_index("permno")[q.names]))
+    corr = pd.concat(found).groupby(level=0, sort=False).median()
+    wrong = mislabeled(corr)
+    if wrong:
+        raise SystemExit(f"these signals of the authors' panel match another of ours better, so ALIAS is probably wrong: {wrong}")
+    if unmatched(corr):
+        raise SystemExit(f"these signals can't be compared with the authors' panel, or have the opposite sign: {unmatched(corr)}")
+    others = corr.mask(np.eye(len(corr), dtype=bool)).dropna(how="all")
+    pd.DataFrame({"release_column": ["" if n in FROM_CRSP else ALIAS.get(n, n) for n in corr.index], "rank_correlation": np.diag(corr)}, index=corr.index).join(
+        pd.DataFrame({"closest_other": others.idxmax(axis=1), "closest_other_correlation": others.max(axis=1)})).to_csv(C.RESULTS / "signal_match.csv", index_label="signal", float_format="%.4f")
+    print("names checked against the authors' panel in", len(months), "months", flush=True)
+
+
 def main(last: str, folder: Path) -> None:
+    check_names()
     names = panel().names
     absent = [n for n in names if n not in FROM_CRSP and ALIAS.get(n, n) not in pq.ParquetFile(OSAP / "Predictors.parquet").schema_arrow.names]
     print("not in the signal file, so missing throughout:", absent or "none", flush=True)
