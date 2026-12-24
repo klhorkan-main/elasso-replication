@@ -1,11 +1,12 @@
 """The committed results say what the paper says. These read files only, so they run without the data."""
 import json
 
+import numpy as np
 import pandas as pd
 
 from elasso import config as C
 from elasso.evaluate import sharpe
-from elasso.inference import Z95, mean_diff
+from elasso.inference import Z95, compare, mean_diff
 
 
 def load(name):
@@ -182,3 +183,19 @@ def test_dropping_one_month_often_takes_t_below_2():
         t = [paired_t((m["e_lasso"] - m[k]).drop(month)) for month in m.index]
         low, high = (sum(x < cutoff for x in t) for cutoff in (1.98, 2.02))
         assert low <= reported <= high and high - low <= 6
+
+
+def test_headline_gaps_follow_from_the_saved_monthly_series():
+    """Recomputes the Sharpe gaps, intervals and holdout t-statistics from monthly returns, so the inference code is tested too."""
+    m, r = pd.read_csv(C.RESULTS / "monthly_series.csv", header=[0, 1], index_col=0), load("comparison.json")["primary"]
+    for k in ("no_lasso_half", "no_lasso_est"):
+        got, want = compare(m["e_lasso"], m[k]), r[f"vs_{k}"]
+        assert got["months"] == 624
+        assert np.allclose(got["d_sharpe"]["ci90"], want["d_sharpe"]["ci90"], atol=1e-3)
+        assert np.allclose(got["d_sharpe_bootstrap_ci90"], want["d_sharpe_bootstrap_ci90"], atol=1e-3)
+    h = pd.read_csv(C.RESULTS / "monthly_series_rebuilt.csv", index_col=0).loc["2022-01-01":]
+    assert len(h) == 48
+    for k, lag6, lag12 in (("no_lasso_half", 1.77, 2.00), ("no_lasso_est", 1.72, 1.92)):
+        for lag, want in ((6, lag6), (12, lag12)):
+            est, se = mean_diff(h["e_lasso"] - h[k], lag)
+            assert abs(est / se - want) < 0.006
